@@ -1,7 +1,7 @@
 # The Cricket Vault: growth playbook
 
 The daily task follows this file when choosing, titling and captioning posts. The weekly review rewrites it
-from the channel's real numbers. Keep it short: rules, the evidence for each rule, and what's being tested.
+from the channel's real numbers: rules, the evidence for each, and what's being tested.
 
 ## How the Shorts algorithm judges us (what we optimise)
 
@@ -19,8 +19,8 @@ from the channel's real numbers. Keep it short: rules, the evidence for each rul
   Evidence (5 videos): three 17-20s build-ups kept 12-13% of feed viewers; two finished-ranking cards 21% and 30%.
 - **Post one Short every day** (Deepak, 16 Nov). Gap days get almost nothing: 6 Nov 37 views,
   10 Nov 46, vs 200-1,067 on most days a new Short went out. Exception seen: 14 Nov got 289 because
-  the 13 Nov McGrath card was still being pushed. Metricool posts up to 20 a month (16 used in Nov
-  by 22 Nov); past that, the daily task sends Deepak the video and upload text to upload himself.
+  the 13 Nov McGrath card was still being pushed. Metricool posts up to 20 a month (all 20 used by
+  26 Nov); past that, the daily task sends Deepak the video and upload text to upload himself.
 - **Cards fill the screen: 5 rows is the target, never 2** (rule, 5 cards; channel-day views, not
   per-video). 5-row cards had the three best launch days: Rabada 1,067 (4 Nov), McGrath 598 (13 Nov),
   Akash 515 (8 Nov). 2-row cards were the two weakest card days: Arshdeep 204-322, Abhishek 38-126.
@@ -40,27 +40,27 @@ from the channel's real numbers. Keep it short: rules, the evidence for each rul
 
 ## Content mix for next week
 
-- Every post a 6s record card with 5 ranked rows. Ready now: fastest ODI double hundreds (Gill 117 ->
-  Brook 114), Sooryavanshi 11-ball List A fifty (age 15 is the hook: put it in frame 1 and the title).
+- Every post a 6s record card with 5 ranked rows. Ready now: McCullum's 54-ball Test hundred in his final
+  match. Both ready cards from last week (fastest ODI 100s, Sooryavanshi) went out 23-27 Nov.
 - Lead with the smallest, most shocking number. Old all-time records (Laker, McGrath) and minnow
   records (Ivory Coast 7, Yeshey 8/7) are both fair game; we can't yet say which does better.
 - Comparisons stay parked; if one is unparked, use the 6s `versus` result card only.
 
 ## Being tested
 
-- Posting time: posts per slot so far: 13:00 = 4, 17:30 = 3, 19:30 = 6 (5 of them before the card era),
-  21:30 = 4. Enough posts, but no per-video data to judge them (see History). Next week puts 19:30
-  back in on two days so every slot has card-era posts. Decide on stayed rate + views in first 48h.
+- Posting time: posts per slot so far: 13:00 = 6, 17:30 = 5, 19:30 = 8 (5 before the card era), 21:30 = 5.
+  Every slot has enough posts; none can be judged until per-video data returns (see History). 29 Nov
+  rotation gives each slot weekdays it has had least. Decide on stayed rate + views in first 48h.
 - "Follow for more cricket records" pill on cards (from 9 Nov): 0 -> 7 subscribers 10-13 Nov, then flat
   to 16 Nov (latest data). Can't tie subscribers to videos yet.
-- Old-record vs recent-record vs minnow-record cards: 6 cards posted 15-22 Nov, no data yet.
+- Old-record vs recent-record vs minnow-record cards: 13 cards posted 15-29 Nov, none measured yet.
+- Teen-prodigy hook ("A 15-year-old...", 23 and 26 Nov): 2 posts, no data yet.
 
 ## History
 
 - 3 Nov 2026: baseline. 3 Shorts, about 1,600 views, 5 likes, 0 comments, 0 subscribers.
 - 8 Nov 2026: 3,068 views (+1,460), 0 subs. Stayed 18% (cards 23%, others 13%). Added records > comparisons.
-- 15 Nov 2026: no vidIQ. Views 1,197 (7-12 Nov) vs 3,122; first 7 subs. Added daily posting, top-5, small number.
-- 16 Nov 2026: Deepak approved daily posting (manual upload once Metricool's 20/month is used) and 3-5 row cards.
-- 22 Nov 2026: 0 vidIQ credits again; Metricool data stops at 14 Nov (views) / 16 Nov (subs), so none of
-  the 6 Shorts of 17-22 Nov can be measured. McGrath 5-row card: 598 + 289 views. "5 rows" promoted to a rule.
-  Rotation now brings 19:30 back on Mon/Fri.
+- 15-16 Nov 2026: views 1,197 (7-12 Nov) vs 3,122; first 7 subs. Daily posting + 3-5 row cards (Deepak OK'd).
+- 22 Nov 2026: 0 vidIQ credits; Metricool stuck at 14/16 Nov. McGrath 598 + 289. "5 rows" made a rule.
+- 29 Nov 2026: blind again: 0 vidIQ credits (renew 30 Nov 23:54 UTC), Metricool still stuck at 14 Nov views /
+  16 Nov subs (7). 13 Shorts (15-29 Nov) unmeasured. Rules unchanged; posting-time rotation moved on.
