@@ -1,0 +1,15 @@
+{
+ "title": "Shortest completed Tests ever",
+ "hook": "A WHOLE TEST. JUST 107 OVERS.",
+ "unit": "BALLS",
+ "format": "Test",
+ "as_of": "2026-11-29",
+ "rows": [
+  {"rank": 1, "player": "India beat South Africa", "team": "IND", "value": "642", "detail": "CAPE TOWN · 2024 · WON BY 7 WICKETS", "highlight": true},
+  {"rank": 2, "player": "Australia beat South Africa", "team": "AUS", "value": "656", "detail": "MELBOURNE · 1932 · INNS & 72 RUNS"},
+  {"rank": 3, "player": "England beat West Indies", "team": "ENG", "value": "672", "detail": "BRIDGETOWN · 1935 · WON BY 4 WICKETS"},
+  {"rank": 4, "player": "Australia beat Bangladesh", "team": "AUS", "value": "750", "detail": "MACKAY · 2026 · INNS & 51 RUNS"},
+  {"rank": 5, "player": "England beat Australia", "team": "ENG", "value": "788", "detail": "MANCHESTER · 1888 · INNS & 21 RUNS"}
+ ],
+ "footnote": "Source: ACS Test records; The News (4 Jan 2024)"
+}

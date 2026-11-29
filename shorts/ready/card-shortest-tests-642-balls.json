@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "SHORTEST COMPLETED TESTS EVER",
+  "hook": "A WHOLE TEST. JUST 107 OVERS.",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "Test",
+  "data_through": "2026-11-29",
+  "highlight": "India beat South Africa",
+  "footnote": "Source: ACS Test records; The News (4 Jan 2024)",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "India beat South Africa",
+      "display": "India beat South Africa",
+      "team": "IND",
+      "value": "642",
+      "detail": "CAPE TOWN · 2024 · WON BY 7 WICKETS",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Australia beat South Africa",
+      "display": "Australia beat South Africa",
+      "team": "AUS",
+      "value": "656",
+      "detail": "MELBOURNE · 1932 · INNS & 72 RUNS",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "England beat West Indies",
+      "display": "England beat West Indies",
+      "team": "ENG",
+      "value": "672",
+      "detail": "BRIDGETOWN · 1935 · WON BY 4 WICKETS",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Australia beat Bangladesh",
+      "display": "Australia beat Bangladesh",
+      "team": "AUS",
+      "value": "750",
+      "detail": "MACKAY · 2026 · INNS & 51 RUNS",
+      "in_progress": false
+    },
+    {
+      "rank": 5,
+      "player": "England beat Australia",
+      "display": "England beat Australia",
+      "team": "ENG",
+      "value": "788",
+      "detail": "MANCHESTER · 1888 · INNS & 21 RUNS",
+      "in_progress": false
+    }
+  ]
+}

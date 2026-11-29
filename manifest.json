@@ -769,6 +769,29 @@
    "title": "9 balls 🤯 The fastest T20I fifty ever beat Yuvraj's 12, and it came from Nepal",
    "scheduled_for": "2026-11-28T17:30+05:30",
    "via": "manual"
+  },
+  {
+   "id": "card-shortest-tests-642-balls",
+   "kind": "card",
+   "created": "2026-11-29",
+   "priority": 80,
+   "expires": null,
+   "status": "scheduled",
+   "file": "shorts/ready/card-shortest-tests-642-balls.mp4",
+   "facts_file": "shorts/ready/card-shortest-tests-642-balls.json",
+   "suggested_title": "642 balls 🤯 The shortest Test ever: India beat South Africa in just 107 overs",
+   "verified": true,
+   "wow": "A whole Test match lasted only 642 balls (107 overs): India beat South Africa at Cape Town in Jan 2024, breaking a 1932 record; even this August's 2-day Mackay Test took 750.",
+   "notes": "29 Nov: ACS 'Shortest Completed Test by Balls' (current, incl. 2026/27): 642 SA v Ind Newlands 2023/24; 656 Aus v SA MCG 1931/32; 672 WI v Eng Bridgetown 1934/35; 750 Aus v Ban Mackay 2026/27; 788 Eng v Aus Old Trafford 1888. The News (4 Jan 2024) gives same 642/656/672/788 with results (Ind by 7 wkts; Aus inns & 72; Eng by 4 wkts; Eng inns & 21) and 'breaking the previous record of the Melbourne Test played in 1932'. NewsBytes + Bombay Samachar (23 Aug 2026): Mackay 750 balls, Aus won by an innings and 51 runs, fourth-shortest completed Test. 107 overs = 642/6. ESPNcricinfo's 'shortest by balls' list includes rain-hit draws, so the card says 'completed'. Manual upload (Metricool 20/20 Nov).",
+   "sources": [
+    "https://stats.acscricket.com/Records/Test/Overall/Team/Shortest_Completed_Match_by_Balls.html",
+    "https://www.thenews.com.pk/latest/1144714-sa-v-ind-cape-town-match-breaks-shortest-ever-completed-test-record",
+    "https://www.newsbytesapp.com/news/sports/australia-dominate-bangladesh-in-two-day-test/story",
+    "https://english.bombaysamachar.com/sports-news/australia-bangladesh-second-test-mackay/"
+   ],
+   "title": "642 balls 🤯 The shortest Test ever: India beat South Africa in just 107 overs",
+   "scheduled_for": "2026-11-29T13:00+05:30",
+   "via": "manual"
   }
  ]
 }
