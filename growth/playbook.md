@@ -51,8 +51,14 @@ from the channel's real numbers: rules, the evidence for each, and what's being 
 - Posting time: posts per slot so far: 13:00 = 6, 17:30 = 5, 19:30 = 8 (5 before the card era), 21:30 = 5.
   Every slot has enough posts; none can be judged until per-video data returns (see History). 29 Nov
   rotation gives each slot weekdays it has had least. Decide on stayed rate + views in first 48h.
-- "Follow for more cricket records" pill on cards (from 9 Nov): 0 -> 7 subscribers 10-13 Nov, then flat
-  to 16 Nov (latest data). Can't tie subscribers to videos yet.
+- **Numbered series (from 30 Nov, Deepak OK'd 29 Nov).** Every card is "Cricket Record #N", counting all
+  cards ever posted (19 by 29 Nov, so the next is #20; count kind "card" in schedule_log.json + 1). On the
+  card: `--follow-text "CRICKET RECORD #N · A NEW ONE EVERY DAY"` (replaces "Follow for more cricket
+  records", which took subs 0 -> 7 by 16 Nov, then no data). Not in the YouTube title: the number stays first.
+  Judge on subscribers per 1,000 views vs the 19 earlier cards (about 1 per 850 views up to 16 Nov).
+- **On-screen question and "guess the #1" reveal**: need template changes (report 2026-11-29, proposals
+  6-7). Until then: the pinned first comment asks viewers to guess or name a player who belongs on the
+  list, not pick-a-side; judge on comments per post (0 so far).
 - Old-record vs recent-record vs minnow-record cards: 13 cards posted 15-29 Nov, none measured yet.
 - Teen-prodigy hook ("A 15-year-old...", 23 and 26 Nov): 2 posts, no data yet.
 
@@ -61,6 +67,6 @@ from the channel's real numbers: rules, the evidence for each, and what's being 
 - 3 Nov 2026: baseline. 3 Shorts, about 1,600 views, 5 likes, 0 comments, 0 subscribers.
 - 8 Nov 2026: 3,068 views (+1,460), 0 subs. Stayed 18% (cards 23%, others 13%). Added records > comparisons.
 - 15-16 Nov 2026: views 1,197 (7-12 Nov) vs 3,122; first 7 subs. Daily posting + 3-5 row cards (Deepak OK'd).
-- 22 Nov 2026: 0 vidIQ credits; Metricool stuck at 14/16 Nov. McGrath 598 + 289. "5 rows" made a rule.
+- 22 Nov 2026: 0 vidIQ credits; Metricool stuck. McGrath 598 + 289. "5 rows" made a rule.
 - 29 Nov 2026: blind again: 0 vidIQ credits (renew 30 Nov 23:54 UTC), Metricool still stuck at 14 Nov views /
-  16 Nov subs (7). 13 Shorts (15-29 Nov) unmeasured. Rules unchanged; posting-time rotation moved on.
+  16 Nov subs (7). 13 Shorts unmeasured. Rules unchanged; new time rotation. Deepak OK'd numbered-series test.
