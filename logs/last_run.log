@@ -1,7 +1,9 @@
-started: 2026-11-29 02:28:57 UTC
-total 20
-drwxr-xr-x  2 runner runner  4096 Nov 29 02:29 .
-drwxrwxrwt 12 root   root    4096 Nov 29 02:29 ..
--rw-r--r--  1 runner runner 12124 Nov 29 02:29 recent.zip
-No usable Cricsheet data was downloaded.
-finished: 2026-11-29 02:29:07 UTC; render step outcome: failure
+started: 2026-11-30 02:35:45 UTC
+total 600
+drwxr-xr-x  2 runner runner   4096 Nov 30 02:35 .
+drwxrwxrwt 13 root   root     4096 Nov 30 02:35 ..
+-rw-r--r--  1 runner runner 604174 Nov 30 02:35 recent.zip
+Today 2026-11-30; recent data: recent.zip
+Worm candidates since 2026-11-25: 0
+Ready to schedule: 2 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54']
+finished: 2026-11-30 02:35:56 UTC; render step outcome: success
