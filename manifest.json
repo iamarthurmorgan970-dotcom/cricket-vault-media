@@ -735,18 +735,21 @@
       "created": "2026-11-27",
       "priority": 80,
       "expires": null,
-      "status": "ready",
+      "status": "scheduled",
       "file": "shorts/ready/card-fastest-test-hundreds-mccullum-54.mp4",
       "facts_file": "shorts/ready/card-fastest-test-hundreds-mccullum-54.json",
       "suggested_title": "54 balls 🤯 The fastest hundred in Test history came in Brendon McCullum's LAST Test",
       "verified": true,
       "wow": "Brendon McCullum hit the fastest Test hundred ever (54 balls v Australia, Christchurch, Feb 2016) in his final international match; Viv Richards and Misbah needed 56.",
-      "notes": "27 Nov: ESPNcricinfo 'Fastest hundreds (by balls faced) in Tests': McCullum 54 (NZ v Aus, Christchurch 2015/16), Richards 56 (WI v Eng, St John's 1985/86), Misbah 56 (Pak v Aus, Abu Dhabi 2014/15), Gilchrist 57 (Aus v Eng, Perth 2006/07), Gregory 67 (Aus v SA, Johannesburg 1921/22); 6th Chanderpaul/Warner/Head 69. Howstat top 5 identical with dates (McCullum 20/02/2016, Richards 11/04/1986, Misbah 30/10/2014, Gilchrist 14/12/2006, Gregory 12/11/1921). 'Last Test': cricket.com.au 'reaches triple figures from just 54 balls in his final international match'. All top 5 retired. Misbah also tops the Test-fifty card (posted 25 Nov): space it out.",
+      "notes": "27 Nov: ESPNcricinfo 'Fastest hundreds (by balls faced) in Tests': McCullum 54 (NZ v Aus, Christchurch 2015/16), Richards 56 (WI v Eng, St John's 1985/86), Misbah 56 (Pak v Aus, Abu Dhabi 2014/15), Gilchrist 57 (Aus v Eng, Perth 2006/07), Gregory 67 (Aus v SA, Johannesburg 1921/22); 6th Chanderpaul/Warner/Head 69. Howstat top 5 identical with dates (McCullum 20/02/2016, Richards 11/04/1986, Misbah 30/10/2014, Gilchrist 14/12/2006, Gregory 12/11/1921). 'Last Test': cricket.com.au 'reaches triple figures from just 54 balls in his final international match'. All top 5 retired. Misbah also tops the Test-fifty card (posted 25 Nov): space it out. 30 Nov: re-rendered with 'CRICKET RECORD #20 · A NEW ONE EVERY DAY' (numbered-series test); all top 5 retired, verified card; handed to Deepak for manual upload 30 Nov 13:00 IST.",
       "sources": [
         "https://www.espncricinfo.com/records/fastest-hundreds-by-balls-faced-210170",
         "https://howstat.com/cricket/Statistics/Batting/BattingFastest100.asp",
         "https://www.cricket.com.au/news/3276415"
-      ]
+      ],
+      "title": "54 balls 🤯 The fastest hundred in Test history came in Brendon McCullum's LAST Test",
+      "scheduled_for": "2026-11-30T13:00:00+05:30",
+      "via": "manual"
     },
     {
       "id": "card-fastest-t20i-fifties-airee-9",
@@ -792,6 +795,25 @@
       "title": "642 balls 🤯 The shortest Test ever: India beat South Africa in just 107 overs",
       "scheduled_for": "2026-11-29T13:00+05:30",
       "via": "manual"
+    },
+    {
+      "id": "card-lowest-odi-totals-35",
+      "kind": "card",
+      "created": "2026-11-30",
+      "priority": 80,
+      "expires": null,
+      "status": "ready",
+      "file": "shorts/ready/card-lowest-odi-totals-35.mp4",
+      "facts_file": "shorts/ready/card-lowest-odi-totals-35.json",
+      "suggested_title": "35 all out 🤯 The lowest total in ODI history has happened TWICE: Zimbabwe and USA",
+      "verified": true,
+      "wow": "Two different teams have been bowled out for 35, the joint-lowest ODI total ever: Zimbabwe v Sri Lanka (Harare 2004, 18 overs) and USA v Nepal (Kirtipur 2020, only 12 overs).",
+      "notes": "30 Nov: ICC (12 Feb 2020) lowest-totals table: 35 Zim v SL Harare Apr 2004 18.0 ov; 35 USA v Nepal Kirtipur Feb 2020 12.0 ov; 36 Canada v SL Paarl Feb 2003 18.4; 38 Zim v SL Colombo Dec 2001 15.4; 43 SL v SA Paarl Jan 2012 20.1 (Pak 43 v WI 1993 ties 5th). Wisden 2 Nov 2023 list identical; Cricketide (13 Nov 2026) and CricScope (updated 23 Sep 2026) still show no lower total. ICC: USA lost last 9 wickets for 8 runs. Rendered as CRICKET RECORD #21: if it is not the next card posted, re-render with the right number. cricket_videos.py now highlights exactly the flagged rows in spec cards (Zimbabwe appears twice).",
+      "sources": [
+        "https://www.icc-cricket.com/news/lamichhane-takes-six-as-nepal-bundle-usa-out-for-record-35",
+        "https://www.wisden.com/series/icc-mens-cricket-world-cup-2023-24/cricket-news/lowest-totals-ever-record-in-odi-history-who-full-list-lowest-team-scores-mens-odis-world-cups",
+        "https://cricketide.com/records/lowest-score-odi/"
+      ]
     }
   ]
 }

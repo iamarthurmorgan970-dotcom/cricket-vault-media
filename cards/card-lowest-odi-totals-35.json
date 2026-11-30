@@ -1,0 +1,15 @@
+{
+ "title": "Lowest totals ever in men's ODIs",
+ "hook": "35 ALL OUT. IT HAPPENED TWICE.",
+ "unit": "RUNS",
+ "format": "ODI",
+ "as_of": "2026-11-30",
+ "rows": [
+  {"rank": 1, "player": "Zimbabwe", "team": "ZIM", "value": "35", "detail": "v SRI LANKA · HARARE · 2004 · 18 OVERS", "highlight": true},
+  {"rank": 1, "player": "USA", "team": "USA", "value": "35", "detail": "v NEPAL · KIRTIPUR · 2020 · 12 OVERS", "highlight": true},
+  {"rank": 3, "player": "Canada", "team": "CAN", "value": "36", "detail": "v SRI LANKA · PAARL · 2003"},
+  {"rank": 4, "player": "Zimbabwe", "team": "ZIM", "value": "38", "detail": "v SRI LANKA · COLOMBO · 2001"},
+  {"rank": 5, "player": "Sri Lanka", "team": "SL", "value": "43", "detail": "v SOUTH AFRICA · PAARL · 2012"}
+ ],
+ "footnote": "Source: ICC, 12 Feb 2020; Wisden, 2 Nov 2023"
+}

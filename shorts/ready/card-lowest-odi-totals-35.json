@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "LOWEST TOTALS EVER IN MEN'S ODIS",
+  "hook": "35 ALL OUT. IT HAPPENED TWICE.",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "ODI",
+  "data_through": "2026-11-30",
+  "highlight": "Zimbabwe",
+  "footnote": "Source: ICC, 12 Feb 2020; Wisden, 2 Nov 2023",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Zimbabwe",
+      "display": "Zimbabwe",
+      "team": "ZIM",
+      "value": "35",
+      "detail": "v SRI LANKA · HARARE · 2004 · 18 OVERS",
+      "in_progress": false
+    },
+    {
+      "rank": 1,
+      "player": "USA",
+      "display": "USA",
+      "team": "USA",
+      "value": "35",
+      "detail": "v NEPAL · KIRTIPUR · 2020 · 12 OVERS",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "Canada",
+      "display": "Canada",
+      "team": "CAN",
+      "value": "36",
+      "detail": "v SRI LANKA · PAARL · 2003",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Zimbabwe",
+      "display": "Zimbabwe",
+      "team": "ZIM",
+      "value": "38",
+      "detail": "v SRI LANKA · COLOMBO · 2001",
+      "in_progress": false
+    },
+    {
+      "rank": 5,
+      "player": "Sri Lanka",
+      "display": "Sri Lanka",
+      "team": "SL",
+      "value": "43",
+      "detail": "v SOUTH AFRICA · PAARL · 2012",
+      "in_progress": false
+    }
+  ]
+}

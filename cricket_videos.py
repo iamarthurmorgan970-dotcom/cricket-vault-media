@@ -1837,7 +1837,7 @@ def cmd_card(a):
             sys.exit(f"card spec needs 3-5 rows, got {len(spec['rows'])}: add verified next-best entries "
                      "from the source, or pick another fact.")
         shown =[dict(rank=r.get("rank", i + 1), player=r["player"], team=r.get("team", ""),
-                      value=r["value"], sub=r.get("detail", ""), star=False)
+                      value=r["value"], sub=r.get("detail", ""), star=False, hl=bool(r.get("highlight")))
                  for i, r in enumerate(spec["rows"])]
         hl = next((r["player"] for r in spec["rows"] if r.get("highlight")), None)
         title, hook = spec["title"].upper(), spec.get("hook", "").upper()
@@ -1922,7 +1922,8 @@ def cmd_card(a):
     top_y -= max(0, (top_y - bottom_y - block) / 2)          # centre short lists in the space
     for i, r in enumerate(shown):
         y = top_y - i * (rh + gap) - rh
-        is_hl = r["player"] == hl
+        # spec cards: highlight exactly the flagged rows (a team can appear twice, e.g. Zimbabwe 35 and 38)
+        is_hl = r["hl"] if "hl" in r else r["player"] == hl
         box_ = fig.add_artist(FancyBboxPatch((bx, y), bw, rh, boxstyle="round,pad=0,rounding_size=24", transform=I,
                                              fc="#24231f" if is_hl else "#1a1a19", ec=YELLOW if is_hl else "#2c2c2a",
                                              lw=5 if is_hl else 2))
