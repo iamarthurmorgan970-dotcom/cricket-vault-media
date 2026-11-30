@@ -1,0 +1,16 @@
+0:00 s01_hook
+0:38 s02_title
+0:44 s03_where
+1:11 s04_name
+1:42 s05_discovery
+2:14 s06_howmany
+2:54 s07_layers
+3:35 s08_paint
+4:07 s09_famous
+4:37 s10_tools
+5:09 s11_age
+5:41 s12_world
+6:33 s13_unesco
+7:09 s14_visit
+7:41 s15_caveat
+8:09 s16_outro
