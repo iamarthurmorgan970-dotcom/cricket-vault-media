@@ -1,0 +1,87 @@
+[
+ {
+  "id": "s01_hook",
+  "text": "On the eighteenth of November, a spacecraft launched in nineteen seventy-seven became the first human-made object to sit one light-day from Earth. That's about twenty-five point nine billion kilometres. It took Voyager One forty-nine years to get there. Now shrink the Earth to the size of a marble. On that scale, Voyager has gone only about twenty kilometres. And the nearest star would be more than thirty thousand kilometres away. Today, we build the solar system at true scale.",
+  "hold": 1.0
+ },
+ {
+  "id": "s02_title",
+  "text": "The true scale of the solar system.",
+  "hold": 1.5
+ },
+ {
+  "id": "s03_poster",
+  "text": "You've seen this picture a hundred times. Eight planets in a neat row, all close together, the Sun peeking in from the side. It's useful, but it's wrong in two ways at once. The sizes are squashed, and the distances are squashed even more. Draw the sizes right, and the gaps won't fit on the page. Draw the gaps right, and the planets vanish. So let's do one at a time.",
+  "hold": 1.5
+ },
+ {
+  "id": "s04_sizes",
+  "text": "Sizes first, using NASA's figures. Earth is about twelve thousand seven hundred and fifty-six kilometres wide. Mercury is less than half that. Venus is almost Earth's twin. Mars is about half. Then the giants. Neptune and Uranus are each about four Earths across. Saturn is more than nine. And Jupiter is about one hundred and forty-three thousand kilometres wide, roughly eleven Earths side by side.",
+  "hold": 2.0
+ },
+ {
+  "id": "s05_sun",
+  "text": "And all of them are tiny next to the Sun. The Sun is about one point three nine million kilometres across, roughly one hundred and nine Earths. NASA says it would take about one point three million Earths to fill its volume. And the Sun holds about ninety-nine point eight percent of the solar system's mass, by NASA's count. Every planet, moon and asteroid together is the rounding error.",
+  "hold": 2.0
+ },
+ {
+  "id": "s06_marble",
+  "text": "Now the distances, and for that we need a scale model. Make the Earth one centimetre wide, about the size of a marble. On that scale, the Sun is a ball about one point one metres across. And it isn't next to us. It's about one hundred and seventeen metres away. Hold up a marble, and picture a ball the height of a small child, more than a hundred metres down the road. That's the Sun and the Earth.",
+  "hold": 2.0
+ },
+ {
+  "id": "s07_moon",
+  "text": "The Moon, on this scale, is under three millimetres wide, about thirty centimetres from the marble. That gap is about three hundred and eighty-four thousand kilometres in real life. You may have heard that every other planet could fit in that gap. Add up NASA's diameters, and the seven planets come to about three hundred and eighty-eight thousand kilometres. At the average distance, they don't quite fit. The claim only works when the Moon is farther away than usual.",
+  "hold": 2.0
+ },
+ {
+  "id": "s08_inner",
+  "text": "Back to our walk. Start at the Sun, the big ball. Mercury, a grain under four millimetres, sits about forty-five metres away. Venus, almost a marble, at about eighty-five metres. Earth at one hundred and seventeen. And Mars, about half a centimetre, at roughly one hundred and seventy-nine metres. All four rocky planets fit inside a couple of hundred metres. And that is the crowded part.",
+  "hold": 2.0
+ },
+ {
+  "id": "s09_outer",
+  "text": "Keep walking. Jupiter, a ball about eleven centimetres wide, is six hundred and ten metres from the Sun. Saturn, about nine and a half centimetres, is more than a kilometre away. Uranus, four centimetres, about two point two kilometres. And Neptune, also about four centimetres, sits three and a half kilometres from the Sun. Pluto, a speck under two millimetres, is out at about four point six kilometres on average.",
+  "hold": 2.0
+ },
+ {
+  "id": "s10_empty",
+  "text": "Now step back and look at the whole model. A circle seven kilometres across, with a one metre ball in the middle, and eight small balls and pebbles scattered along the way. The biggest of them is eleven centimetres. Everything else is empty space. That's why every space poster cheats. A true picture of the solar system is almost entirely black.",
+  "hold": 2.0
+ },
+ {
+  "id": "s11_light",
+  "text": "Another way to feel the distances is with light, the fastest thing there is, at about three hundred thousand kilometres a second. Light from the Moon reaches us in about one point three seconds. Sunlight takes about eight minutes and twenty seconds to reach Earth. It needs about forty-three minutes to reach Jupiter. And a little over four hours to reach Neptune. When you look at Neptune through a telescope, you are seeing it as it was about four hours ago.",
+  "hold": 2.0
+ },
+ {
+  "id": "s12_years",
+  "text": "Distance also stretches time. A year is one trip around the Sun. Earth does it in three hundred and sixty-five days. Jupiter takes almost twelve of our years. Saturn about twenty-nine. Uranus about eighty-four. Neptune about one hundred and sixty-four years. And Pluto, about two hundred and forty-eight. In your whole lifetime, Neptune will only make part of one lap.",
+  "hold": 2.0
+ },
+ {
+  "id": "s13_voyager",
+  "text": "Now Voyager One. It launched on the fifth of September, nineteen seventy-seven, and has coasted for decades at about eleven miles a second, roughly seventeen point seven kilometres every second. In twenty twelve, it became the first human-made spacecraft to enter interstellar space. And on the eighteenth of November, twenty twenty-six, it reached one light-day from Earth, about one hundred and seventy-three times the distance from Earth to the Sun. A command now takes about a day to reach it, and another day for the reply to come back.",
+  "hold": 2.0
+ },
+ {
+  "id": "s14_marble_voyager",
+  "text": "Put that on our marble model. Neptune is three and a half kilometres from the Sun. Voyager, after forty-nine years of travel, is about twenty kilometres from the marble. It's the farthest anything we've built has ever gone. And on this scale, it would still fit inside one city.",
+  "hold": 2.0
+ },
+ {
+  "id": "s15_star",
+  "text": "So where's the nearest star? NASA puts Proxima Centauri four point two four light-years away. A light-year is about nine and a half trillion kilometres. On our marble scale, Proxima would be about thirty-one thousand five hundred kilometres away, roughly two and a half times the width of the real Earth. Voyager isn't heading that way. But even if it were, at its average pace so far, one light-day every forty-nine years, it would need about seventy-six thousand years to cover the gap.",
+  "hold": 2.0
+ },
+ {
+  "id": "s16_recap",
+  "text": "So here's the true scale. If the Earth is a marble, the Sun is a one metre ball a hundred and seventeen metres away. Jupiter is six hundred metres out. Neptune, three and a half kilometres. Our most distant spacecraft, twenty kilometres. And the next star, thirty-one thousand kilometres. Everything we've ever touched is in the first step of a very long walk.",
+  "hold": 2.0
+ },
+ {
+  "id": "s17_outro",
+  "text": "Which number surprised you most? The Sun holding nearly all the mass, Neptune's four hour light delay, or the nearest star two and a half Earths away on a marble scale? Tell me in the comments. And subscribe to True Scale, where we put the world, and everything around it, at its real size.",
+  "hold": 2.5
+ }
+]

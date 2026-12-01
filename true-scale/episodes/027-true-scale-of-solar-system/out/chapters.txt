@@ -1,0 +1,17 @@
+0:00 s01_hook
+0:37 s02_title
+0:42 s03_poster
+1:09 s04_sizes
+1:41 s05_sun
+2:12 s06_marble
+2:41 s07_moon
+3:13 s08_inner
+3:43 s09_outer
+4:15 s10_empty
+4:42 s11_light
+5:13 s12_years
+5:42 s13_voyager
+6:24 s14_marble_voyager
+6:46 s15_star
+7:24 s16_recap
+7:51 s17_outro
