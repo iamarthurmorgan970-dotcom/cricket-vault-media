@@ -802,17 +802,40 @@
       "created": "2026-11-30",
       "priority": 80,
       "expires": null,
-      "status": "ready",
+      "status": "scheduled",
       "file": "shorts/ready/card-lowest-odi-totals-35.mp4",
       "facts_file": "shorts/ready/card-lowest-odi-totals-35.json",
       "suggested_title": "35 all out 🤯 The lowest total in ODI history has happened TWICE: Zimbabwe and USA",
       "verified": true,
       "wow": "Two different teams have been bowled out for 35, the joint-lowest ODI total ever: Zimbabwe v Sri Lanka (Harare 2004, 18 overs) and USA v Nepal (Kirtipur 2020, only 12 overs).",
-      "notes": "30 Nov: ICC (12 Feb 2020) lowest-totals table: 35 Zim v SL Harare Apr 2004 18.0 ov; 35 USA v Nepal Kirtipur Feb 2020 12.0 ov; 36 Canada v SL Paarl Feb 2003 18.4; 38 Zim v SL Colombo Dec 2001 15.4; 43 SL v SA Paarl Jan 2012 20.1 (Pak 43 v WI 1993 ties 5th). Wisden 2 Nov 2023 list identical; Cricketide (13 Nov 2026) and CricScope (updated 23 Sep 2026) still show no lower total. ICC: USA lost last 9 wickets for 8 runs. Rendered as CRICKET RECORD #21: if it is not the next card posted, re-render with the right number. cricket_videos.py now highlights exactly the flagged rows in spec cards (Zimbabwe appears twice).",
+      "notes": "30 Nov: ICC (12 Feb 2020) lowest-totals table: 35 Zim v SL Harare Apr 2004 18.0 ov; 35 USA v Nepal Kirtipur Feb 2020 12.0 ov; 36 Canada v SL Paarl Feb 2003 18.4; 38 Zim v SL Colombo Dec 2001 15.4; 43 SL v SA Paarl Jan 2012 20.1 (Pak 43 v WI 1993 ties 5th). Wisden 2 Nov 2023 list identical; Cricketide (13 Nov 2026) and CricScope (updated 23 Sep 2026) still show no lower total. ICC: USA lost last 9 wickets for 8 runs. Rendered as CRICKET RECORD #21: if it is not the next card posted, re-render with the right number. cricket_videos.py now highlights exactly the flagged rows in spec cards (Zimbabwe appears twice). 1 Dec: posted as Cricket Record #21 via Metricool (Tue 17:30 IST).",
       "sources": [
         "https://www.icc-cricket.com/news/lamichhane-takes-six-as-nepal-bundle-usa-out-for-record-35",
         "https://www.wisden.com/series/icc-mens-cricket-world-cup-2023-24/cricket-news/lowest-totals-ever-record-in-odi-history-who-full-list-lowest-team-scores-mens-odis-world-cups",
         "https://cricketide.com/records/lowest-score-odi/"
+      ],
+      "title": "35 all out 🤯 The lowest total in ODI history has happened TWICE: Zimbabwe and USA",
+      "scheduled_for": "2026-12-01T17:30:00+05:30",
+      "metricool_id": 448784022,
+      "via": "metricool"
+    },
+    {
+      "id": "card-highest-odi-scores-rohit-264",
+      "kind": "card",
+      "created": "2026-12-01",
+      "priority": 80,
+      "expires": null,
+      "status": "ready",
+      "file": "shorts/ready/card-highest-odi-scores-rohit-264.mp4",
+      "facts_file": "shorts/ready/card-highest-odi-scores-rohit-264.json",
+      "suggested_title": "264 🤯 Rohit Sharma outscored the whole Sri Lanka team, and it's still the highest ODI score ever",
+      "verified": true,
+      "wow": "Rohit's 264 (173 balls, Kolkata 2014) is still the highest ODI score 12 years on, and it beat Sri Lanka's entire total of 251. He was dropped on 4.",
+      "notes": "1 Dec: CricTracker list (modified 24 Nov 2026): Rohit 264 (173 b), Guptill 237* (163), Sehwag 219 (149), Gayle 215 (147), Fakhar 210* (156); InsideSport table agrees on scores/opponents/venues/years (Kolkata 2014, Wellington 2015, Indore 2011, Canberra 2015, Bulawayo 2018). Outlook India (13 Nov 2026): 'Twelve years and counting, it remains the highest innings score in ODIs'; 264 off 173, 33 fours, 9 sixes, dropped on 4, SL 251 all out in 43.1 ov. 2026 ODI 200s (Brook 202, Gill) are below 210. Rendered as CRICKET RECORD #22: re-render with the right number if it is not the next card posted.",
+      "sources": [
+        "https://www.crictracker.com/highest-individual-scores-in-odis",
+        "https://www.insidesport.in/cricket/list-of-highest-individual-score-in-mens-odis/",
+        "https://www.outlookindia.com/sports/cricket/on-this-day-rohit-sharma-264-run-innings-india-vs-sri-lanka-odi-record-november-13-2014-eden-gardens"
       ]
     }
   ]

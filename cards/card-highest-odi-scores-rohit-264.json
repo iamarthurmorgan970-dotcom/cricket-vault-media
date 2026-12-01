@@ -1,0 +1,15 @@
+{
+ "title": "Highest individual scores in men's ODIs",
+ "hook": "264. MORE THAN SRI LANKA'S WHOLE TEAM",
+ "unit": "RUNS",
+ "format": "ODI",
+ "as_of": "2026-12-01",
+ "rows": [
+  {"rank": 1, "player": "Rohit Sharma", "team": "IND", "value": "264", "detail": "173 BALLS · v SRI LANKA (251 ALL OUT) · 2014", "highlight": true},
+  {"rank": 2, "player": "Martin Guptill", "team": "NZ", "value": "237*", "detail": "163 BALLS · v WEST INDIES · 2015"},
+  {"rank": 3, "player": "Virender Sehwag", "team": "IND", "value": "219", "detail": "149 BALLS · v WEST INDIES · 2011"},
+  {"rank": 4, "player": "Chris Gayle", "team": "WI", "value": "215", "detail": "147 BALLS · v ZIMBABWE · 2015"},
+  {"rank": 5, "player": "Fakhar Zaman", "team": "PAK", "value": "210*", "detail": "156 BALLS · v ZIMBABWE · 2018"}
+ ],
+ "footnote": "Source: CricTracker, 24 Nov 2026; Outlook India, 13 Nov 2026"
+}
