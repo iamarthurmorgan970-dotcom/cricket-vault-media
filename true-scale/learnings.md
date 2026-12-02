@@ -45,12 +45,15 @@ weaker is an "early signal". Keep it under ~50 lines.
 - Debate prompt on access vs protection (038 "open more shelters or keep them protected?") vs pick-one prompts.
 - First space topic (027 solar system) in the true-scale format, hooked on a two-week-old milestone (Voyager 1 at one
   light-day, 18 Nov 2026) and one running scale ("Earth = 1 cm marble"). Compare CTR/views with 017 and 037.
+- Second Trek vs Trek (040 Har Ki Dun vs Chandrashila, 3 weeks after 005) built on a season contrast ("only one in
+  winter") and a counter-intuitive height hook. Compare with 005 to see if the series earns more winter slots.
 - Rock Wonders now has three videos (018 number hook, 028 geology "why", 038 oldest art); no more until numbers
   show whether it beats the median. Earlier note: Rock Wonders had two different formats (018 number hook, 028 geology "why"); India vs World has one
   (013). Give a series more slots only when its videos beat the channel's median CTR and views/day.
 
 ## History
 
+- 2 Dec 2026: still no Studio data (16th run); chose 040 Har Ki Dun vs Deoriatal-Chandrashila for an India slot after 027, peak winter-trek planning, and the honest twist that only Chandrashila is a winter trek (Tungnath closed 6 Nov 2026).
 - 1 Dec 2026: still no Studio data (15th run); chose 027 The true scale of the solar system for a world slot after 038, the Voyager 1 one-light-day milestone (18 Nov) and the broadest evergreen search in the queue.
 - 30 Nov 2026: still no Studio data (14th run); chose 038 Bhimbetka for an India slot after 037, the winter visiting season, the Jan 2026 "oldest cave art" news (Sulawesi, 67,800+ yrs) as a world comparison, and the open ASI dating question.
 - 27 Nov 2026: still no Studio data (13th run); chose 037 How big are the oceans, really? for India/world balance after 021, the channel's core true-size format (pairs with 017), and 2026 beats (28.7% mapped, High Seas Treaty in force).

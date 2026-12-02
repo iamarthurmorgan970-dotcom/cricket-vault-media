@@ -1,0 +1,17 @@
+0:00 s01_hook
+0:27 s02_title
+0:37 p01_where
+1:15 p02_hkd
+1:46 p03_legend
+2:17 p04_dc
+2:48 p05_tungnath
+3:28 p06_height
+3:54 p07_climb
+4:22 p08_days
+4:55 p09_views
+5:32 p10_when
+6:15 p11_cold
+6:43 p12_remote
+7:13 p13_who
+7:44 p14_verdict
+8:17 s99_outro
