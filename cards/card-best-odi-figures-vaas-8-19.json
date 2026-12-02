@@ -1,0 +1,15 @@
+{
+ "title": "Best bowling figures in men's ODIs",
+ "hook": "8 FOR 19. NOBODY ELSE HAS EVER TAKEN 8",
+ "unit": "WICKETS",
+ "format": "ODI",
+ "as_of": "2026-12-02",
+ "rows": [
+  {"rank": 1, "player": "Chaminda Vaas", "team": "SL", "value": "8/19", "detail": "8 OVERS · v ZIMBABWE · COLOMBO · 2001", "highlight": true},
+  {"rank": 2, "player": "Shahid Afridi", "team": "PAK", "value": "7/12", "detail": "v WEST INDIES · PROVIDENCE · 2013"},
+  {"rank": 3, "player": "Glenn McGrath", "team": "AUS", "value": "7/15", "detail": "v NAMIBIA · POTCHEFSTROOM · 2003"},
+  {"rank": 4, "player": "Rashid Khan", "team": "AFG", "value": "7/18", "detail": "v WEST INDIES · GROS ISLET · 2017"},
+  {"rank": 5, "player": "Wanindu Hasaranga", "team": "SL", "value": "7/19", "detail": "v ZIMBABWE · COLOMBO · 2024"}
+ ],
+ "footnote": "Source: ICC, 12 Jan 2024; Cricket365, 2 Mar 2025"
+}

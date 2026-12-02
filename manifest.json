@@ -825,17 +825,40 @@
       "created": "2026-12-01",
       "priority": 80,
       "expires": null,
-      "status": "ready",
+      "status": "scheduled",
       "file": "shorts/ready/card-highest-odi-scores-rohit-264.mp4",
       "facts_file": "shorts/ready/card-highest-odi-scores-rohit-264.json",
       "suggested_title": "264 🤯 Rohit Sharma outscored the whole Sri Lanka team, and it's still the highest ODI score ever",
       "verified": true,
       "wow": "Rohit's 264 (173 balls, Kolkata 2014) is still the highest ODI score 12 years on, and it beat Sri Lanka's entire total of 251. He was dropped on 4.",
-      "notes": "1 Dec: CricTracker list (modified 24 Nov 2026): Rohit 264 (173 b), Guptill 237* (163), Sehwag 219 (149), Gayle 215 (147), Fakhar 210* (156); InsideSport table agrees on scores/opponents/venues/years (Kolkata 2014, Wellington 2015, Indore 2011, Canberra 2015, Bulawayo 2018). Outlook India (13 Nov 2026): 'Twelve years and counting, it remains the highest innings score in ODIs'; 264 off 173, 33 fours, 9 sixes, dropped on 4, SL 251 all out in 43.1 ov. 2026 ODI 200s (Brook 202, Gill) are below 210. Rendered as CRICKET RECORD #22: re-render with the right number if it is not the next card posted.",
+      "notes": "1 Dec: CricTracker list (modified 24 Nov 2026): Rohit 264 (173 b), Guptill 237* (163), Sehwag 219 (149), Gayle 215 (147), Fakhar 210* (156); InsideSport table agrees on scores/opponents/venues/years (Kolkata 2014, Wellington 2015, Indore 2011, Canberra 2015, Bulawayo 2018). Outlook India (13 Nov 2026): 'Twelve years and counting, it remains the highest innings score in ODIs'; 264 off 173, 33 fours, 9 sixes, dropped on 4, SL 251 all out in 43.1 ov. 2026 ODI 200s (Brook 202, Gill) are below 210. Rendered as CRICKET RECORD #22: re-render with the right number if it is not the next card posted. 2 Dec: scheduled as Cricket Record #22 (22nd card posted), Metricool Wed 21:30 IST.",
       "sources": [
         "https://www.crictracker.com/highest-individual-scores-in-odis",
         "https://www.insidesport.in/cricket/list-of-highest-individual-score-in-mens-odis/",
         "https://www.outlookindia.com/sports/cricket/on-this-day-rohit-sharma-264-run-innings-india-vs-sri-lanka-odi-record-november-13-2014-eden-gardens"
+      ],
+      "title": "264 🤯 Rohit Sharma outscored the whole Sri Lanka team, and it's still the highest ODI score ever",
+      "scheduled_for": "2026-12-02T21:30:00+05:30",
+      "metricool_id": 450403047
+    },
+    {
+      "id": "card-best-odi-figures-vaas-8-19",
+      "kind": "card",
+      "created": "2026-12-02",
+      "priority": 80,
+      "expires": null,
+      "status": "ready",
+      "file": "shorts/ready/card-best-odi-figures-vaas-8-19.mp4",
+      "facts_file": "shorts/ready/card-best-odi-figures-vaas-8-19.json",
+      "suggested_title": "8 for 19 🤯 Chaminda Vaas took the only 8-wicket haul in ODI history, 25 years ago",
+      "verified": true,
+      "wow": "In 50 years of ODIs and 4,900+ matches, only one bowler has ever taken 8 wickets in an innings: Vaas, 8/19 off 8 overs v Zimbabwe in 2001 (with a hat-trick).",
+      "notes": "2 Dec: top 5 from ICC (12 Jan 2024) and Cricket365 (2 Mar 2025) tables: Vaas 8/19 v Zim 2001, Afridi 7/12 v WI 2013, McGrath 7/15 v Namibia 2003, Rashid 7/18 v WI 2017, Hasaranga 7/19 v Zim 2024; venues from Cricket365 (Colombo, Providence, Potchefstroom, Gros Islet, Colombo). Wikipedia (Vaas): 'only eight-wicket haul in ODI cricket history', 8 for 19 off eight overs at SSC Colombo, Dec 2001, spell included his first ODI hat-trick. ESPNcricinfo 2025 table: best 6 wkts; 2026 table: nothing better seen. Rendered as CRICKET RECORD #23: re-render if not the next card posted.",
+      "sources": [
+        "https://www.icc-cricket.com/news/hasaranga-claims-fifth-best-men-s-odi-bowling-figures",
+        "https://www.cricket365.com/odi-cricket/best-figures-in-an-innings-in-odis",
+        "https://en.wikipedia.org/wiki/Chaminda_Vaas",
+        "https://www.espncricinfo.com/records/season/bowling-best-figures-match/2025-2025/one-day-internationals-2"
       ]
     }
   ]

@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "BEST BOWLING FIGURES IN MEN'S ODIS",
+  "hook": "8 FOR 19. NOBODY ELSE HAS EVER TAKEN 8",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "ODI",
+  "data_through": "2026-12-02",
+  "highlight": "Chaminda Vaas",
+  "footnote": "Source: ICC, 12 Jan 2024; Cricket365, 2 Mar 2025",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Chaminda Vaas",
+      "display": "Chaminda Vaas",
+      "team": "SL",
+      "value": "8/19",
+      "detail": "8 OVERS · v ZIMBABWE · COLOMBO · 2001",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Shahid Afridi",
+      "display": "Shahid Afridi",
+      "team": "PAK",
+      "value": "7/12",
+      "detail": "v WEST INDIES · PROVIDENCE · 2013",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "Glenn McGrath",
+      "display": "Glenn McGrath",
+      "team": "AUS",
+      "value": "7/15",
+      "detail": "v NAMIBIA · POTCHEFSTROOM · 2003",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Rashid Khan",
+      "display": "Rashid Khan",
+      "team": "AFG",
+      "value": "7/18",
+      "detail": "v WEST INDIES · GROS ISLET · 2017",
+      "in_progress": false
+    },
+    {
+      "rank": 5,
+      "player": "Wanindu Hasaranga",
+      "display": "Wanindu Hasaranga",
+      "team": "SL",
+      "value": "7/19",
+      "detail": "v ZIMBABWE · COLOMBO · 2024",
+      "in_progress": false
+    }
+  ]
+}
