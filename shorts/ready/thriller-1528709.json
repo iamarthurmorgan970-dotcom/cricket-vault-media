@@ -1,0 +1,113 @@
+{
+  "kind": "thriller",
+  "date": "2026-11-29",
+  "event": "England tour of Australia",
+  "match_number": 4,
+  "format": "T20I",
+  "match_type": "T20",
+  "team_type": "international",
+  "gender": "male",
+  "venue": "Sydney Cricket Ground",
+  "city": "Sydney",
+  "teams": [
+    "England",
+    "Australia"
+  ],
+  "result": "England won by 7 runs",
+  "outcome": {
+    "winner": "England",
+    "by": {
+      "runs": 7
+    }
+  },
+  "player_of_match": [
+    "MR Marsh"
+  ],
+  "super_over": false,
+  "innings": [
+    {
+      "team": "England",
+      "runs": 181,
+      "wickets": 7,
+      "legal_balls": 120,
+      "overs": "20",
+      "declared": false,
+      "top_batters": [
+        {
+          "name": "SM Curran",
+          "runs": 50,
+          "balls": 28
+        },
+        {
+          "name": "JM Coles",
+          "runs": 33,
+          "balls": 29
+        }
+      ],
+      "top_bowlers": [
+        {
+          "name": "SH Johnson",
+          "wickets": 2,
+          "conceded": 39
+        },
+        {
+          "name": "RP Meredith",
+          "wickets": 2,
+          "conceded": 44
+        }
+      ]
+    },
+    {
+      "team": "Australia",
+      "runs": 174,
+      "wickets": 7,
+      "legal_balls": 120,
+      "overs": "20",
+      "declared": false,
+      "top_batters": [
+        {
+          "name": "MR Marsh",
+          "runs": 119,
+          "balls": 57
+        },
+        {
+          "name": "SB Harper",
+          "runs": 18,
+          "balls": 16
+        }
+      ],
+      "top_bowlers": [
+        {
+          "name": "HT Crocombe",
+          "wickets": 3,
+          "conceded": 28
+        },
+        {
+          "name": "AU Rashid",
+          "wickets": 1,
+          "conceded": 14
+        }
+      ]
+    }
+  ],
+  "chase": {
+    "target": 182,
+    "target_balls": 120,
+    "final_over_reached": true,
+    "needed_in_final_over": 12,
+    "chased": false,
+    "balls_to_spare": null
+  },
+  "match_id": "1528709",
+  "on_screen_title": "AUS NEED 12 OFF 6",
+  "final_over": [
+    "1",
+    "1",
+    "1",
+    "W",
+    "W",
+    "1"
+  ],
+  "before_final_over": "170/5",
+  "top_bowler_wickets_before_final_over": 1
+}
