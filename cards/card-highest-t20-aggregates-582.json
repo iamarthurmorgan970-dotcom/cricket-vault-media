@@ -1,0 +1,15 @@
+{
+ "title": "Most runs in a single T20 match",
+ "hook": "OLD WORLD RECORD SMASHED BY 33 RUNS",
+ "unit": "RUNS",
+ "format": "T20",
+ "as_of": "2026-12-02",
+ "rows": [
+  {"rank": 1, "player": "Punjab v Mumbai", "team": "PUN", "value": "582", "detail": "326/7 & 256 · NAGPUR · 2 DEC 2026", "highlight": true},
+  {"rank": 2, "player": "SRH v RCB", "team": "SRH", "value": "549", "detail": "IPL · BENGALURU · 2024"},
+  {"rank": 3, "player": "MI New York v Washington Freedom", "team": "MINY", "value": "536", "detail": "OAKLAND · 2026"},
+  {"rank": 4, "player": "Delhi Capitals v Punjab Kings", "team": "DC", "value": "529", "detail": "IPL · DELHI · 2026"},
+  {"rank": 5, "player": "SRH v Rajasthan Royals", "team": "SRH", "value": "528", "detail": "IPL · HYDERABAD · 2025"}
+ ],
+ "footnote": "Source: Outlook India, 2 Dec 2026"
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "MOST RUNS IN A SINGLE T20 MATCH",
+  "hook": "OLD WORLD RECORD SMASHED BY 33 RUNS",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "T20",
+  "data_through": "2026-12-02",
+  "highlight": "Punjab v Mumbai",
+  "footnote": "Source: Outlook India, 2 Dec 2026",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Punjab v Mumbai",
+      "display": "Punjab v Mumbai",
+      "team": "PUN",
+      "value": "582",
+      "detail": "326/7 & 256 · NAGPUR · 2 DEC 2026",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "SRH v RCB",
+      "display": "SRH v RCB",
+      "team": "SRH",
+      "value": "549",
+      "detail": "IPL · BENGALURU · 2024",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "MI New York v Washington Freedom",
+      "display": "MI New York v Washington Freedom",
+      "team": "MINY",
+      "value": "536",
+      "detail": "OAKLAND · 2026",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Delhi Capitals v Punjab Kings",
+      "display": "Delhi Capitals v Punjab Kings",
+      "team": "DC",
+      "value": "529",
+      "detail": "IPL · DELHI · 2026",
+      "in_progress": false
+    },
+    {
+      "rank": 5,
+      "player": "SRH v Rajasthan Royals",
+      "display": "SRH v Rajasthan Royals",
+      "team": "SRH",
+      "value": "528",
+      "detail": "IPL · HYDERABAD · 2025",
+      "in_progress": false
+    }
+  ]
+}
