@@ -847,19 +847,22 @@
       "created": "2026-12-02",
       "priority": 80,
       "expires": null,
-      "status": "ready",
+      "status": "scheduled",
       "file": "shorts/ready/card-best-odi-figures-vaas-8-19.mp4",
       "facts_file": "shorts/ready/card-best-odi-figures-vaas-8-19.json",
       "suggested_title": "8 for 19 🤯 Chaminda Vaas took the only 8-wicket haul in ODI history, 25 years ago",
       "verified": true,
       "wow": "In 50 years of ODIs and 4,900+ matches, only one bowler has ever taken 8 wickets in an innings: Vaas, 8/19 off 8 overs v Zimbabwe in 2001 (with a hat-trick).",
-      "notes": "2 Dec: top 5 from ICC (12 Jan 2024) and Cricket365 (2 Mar 2025) tables: Vaas 8/19 v Zim 2001, Afridi 7/12 v WI 2013, McGrath 7/15 v Namibia 2003, Rashid 7/18 v WI 2017, Hasaranga 7/19 v Zim 2024; venues from Cricket365 (Colombo, Providence, Potchefstroom, Gros Islet, Colombo). Wikipedia (Vaas): 'only eight-wicket haul in ODI cricket history', 8 for 19 off eight overs at SSC Colombo, Dec 2001, spell included his first ODI hat-trick. ESPNcricinfo 2025 table: best 6 wkts; 2026 table: nothing better seen. Rendered as CRICKET RECORD #23: re-render if not the next card posted. 3 Dec: re-rendered as CRICKET RECORD #24 because the fresh 582-aggregate card went out first as #23.",
+      "notes": "2 Dec: top 5 from ICC (12 Jan 2024) and Cricket365 (2 Mar 2025) tables: Vaas 8/19 v Zim 2001, Afridi 7/12 v WI 2013, McGrath 7/15 v Namibia 2003, Rashid 7/18 v WI 2017, Hasaranga 7/19 v Zim 2024; venues from Cricket365 (Colombo, Providence, Potchefstroom, Gros Islet, Colombo). Wikipedia (Vaas): 'only eight-wicket haul in ODI cricket history', 8 for 19 off eight overs at SSC Colombo, Dec 2001, spell included his first ODI hat-trick. ESPNcricinfo 2025 table: best 6 wkts; 2026 table: nothing better seen. Rendered as CRICKET RECORD #23: re-render if not the next card posted. 3 Dec: re-rendered as CRICKET RECORD #24 because the fresh 582-aggregate card went out first as #23. 4 Dec: scheduled via Metricool Fri 13:00 IST as CRICKET RECORD #24 (4/20 Dec).",
       "sources": [
         "https://www.icc-cricket.com/news/hasaranga-claims-fifth-best-men-s-odi-bowling-figures",
         "https://www.cricket365.com/odi-cricket/best-figures-in-an-innings-in-odis",
         "https://en.wikipedia.org/wiki/Chaminda_Vaas",
         "https://www.espncricinfo.com/records/season/bowling-best-figures-match/2025-2025/one-day-internationals-2"
-      ]
+      ],
+      "title": "8 for 19 🤯 Chaminda Vaas took the only 8-wicket haul in ODI history, 25 years ago",
+      "scheduled_for": "2026-12-04T13:00:00+05:30",
+      "metricool_id": 453525560
     },
     {
       "id": "thriller-1528709",
@@ -896,6 +899,25 @@
       "title": "582 runs in ONE T20 match 🤯 Punjab v Mumbai just smashed the world record by 33",
       "scheduled_for": "2026-12-03T19:30:00+05:30",
       "metricool_id": 451950384
+    },
+    {
+      "id": "card-highest-test-scores-mulder-367",
+      "kind": "card",
+      "created": "2026-12-04",
+      "priority": 80,
+      "expires": null,
+      "status": "ready",
+      "file": "shorts/ready/card-highest-test-scores-mulder-367.mp4",
+      "facts_file": "shorts/ready/card-highest-test-scores-mulder-367.json",
+      "suggested_title": "367* and he DECLARED 🤯 Wiaan Mulder stopped 33 short of Lara's 400, the highest Test score ever",
+      "verified": true,
+      "wow": "Stand-in captain Wiaan Mulder was 367* v Zimbabwe (334 balls), 33 short of Lara's world-record 400*, and declared at lunch on day 2 instead of chasing it.",
+      "notes": "4 Dec: top 5 exactly as ESPNcricinfo (Ashish Pant, 7 Jul 2025): 400* Lara v Eng St John's 2004; 380 Hayden v Zim Perth 2003; 375 Lara v Eng St John's 1994; 374 Jayawardene v SA Colombo 2006; 367* Mulder v Zim Bulawayo 2025 (334 balls, stand-in captain, declared at lunch on day 2, 'just 33 short of 400'). SEN (8 Jul 2025) gives the same five; Mulder quoted 'Brian Lara keeping that record is exactly the way it should be'; SA declared 626/5. Wikipedia list of Test triple centuries: Mulder (2nd Test from 6 Jul 2025) is the latest Test 300+, nothing higher since. Salman Agha's 300* (Sep 2026) was first-class, not Test. Rendered as CRICKET RECORD #25: re-render if not the next card posted.",
+      "sources": [
+        "https://espncricinfo.com/story/wiaan-mulder-moves-to-fifth-five-highest-scores-in-test-cricket-history-1493973",
+        "https://www.sen.com.au/news/2025/07/08/367-not-out-why-proteas-skipper-didnt-chase-laras-record",
+        "https://en.wikipedia.org/wiki/List_of_Test_cricket_triple_centuries"
+      ]
     }
   ]
 }

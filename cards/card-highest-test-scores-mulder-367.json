@@ -1,0 +1,15 @@
+{
+ "title": "Highest individual scores in Test cricket",
+ "hook": "367* AND HE DECLARED, 33 SHORT OF LARA",
+ "unit": "RUNS",
+ "format": "Test",
+ "as_of": "2026-12-04",
+ "rows": [
+  {"rank": 1, "player": "Brian Lara", "team": "WI", "value": "400*", "detail": "v ENGLAND · ST JOHN'S · 2004"},
+  {"rank": 2, "player": "Matthew Hayden", "team": "AUS", "value": "380", "detail": "v ZIMBABWE · PERTH · 2003"},
+  {"rank": 3, "player": "Brian Lara", "team": "WI", "value": "375", "detail": "v ENGLAND · ST JOHN'S · 1994"},
+  {"rank": 4, "player": "Mahela Jayawardene", "team": "SL", "value": "374", "detail": "v SOUTH AFRICA · COLOMBO · 2006"},
+  {"rank": 5, "player": "Wiaan Mulder", "team": "SA", "value": "367*", "detail": "CAPTAIN · DECLARED · v ZIM · 2025", "highlight": true}
+ ],
+ "footnote": "Source: ESPNcricinfo, 7 Jul 2025"
+}

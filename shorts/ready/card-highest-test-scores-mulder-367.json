@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "HIGHEST INDIVIDUAL SCORES IN TEST CRICKET",
+  "hook": "367* AND HE DECLARED, 33 SHORT OF LARA",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "Test",
+  "data_through": "2026-12-04",
+  "highlight": "Wiaan Mulder",
+  "footnote": "Source: ESPNcricinfo, 7 Jul 2025",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Brian Lara",
+      "display": "Brian Lara",
+      "team": "WI",
+      "value": "400*",
+      "detail": "v ENGLAND · ST JOHN'S · 2004",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Matthew Hayden",
+      "display": "Matthew Hayden",
+      "team": "AUS",
+      "value": "380",
+      "detail": "v ZIMBABWE · PERTH · 2003",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "Brian Lara",
+      "display": "Brian Lara",
+      "team": "WI",
+      "value": "375",
+      "detail": "v ENGLAND · ST JOHN'S · 1994",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Mahela Jayawardene",
+      "display": "Mahela Jayawardene",
+      "team": "SL",
+      "value": "374",
+      "detail": "v SOUTH AFRICA · COLOMBO · 2006",
+      "in_progress": false
+    },
+    {
+      "rank": 5,
+      "player": "Wiaan Mulder",
+      "display": "Wiaan Mulder",
+      "team": "SA",
+      "value": "367*",
+      "detail": "CAPTAIN · DECLARED · v ZIM · 2025",
+      "in_progress": false
+    }
+  ]
+}
