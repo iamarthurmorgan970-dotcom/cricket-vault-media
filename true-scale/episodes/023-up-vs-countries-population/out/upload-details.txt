@@ -1,0 +1,65 @@
+TRUE SCALE 023: Uttar Pradesh vs the World (population)   (length 8:21)
+
+TITLE OPTIONS (best first)
+1. If Uttar Pradesh Were a Country, It Would Be #6 in the World
+2. Uttar Pradesh vs the World: 241 Million People
+3. UP Has More People Than Brazil, Russia or Nigeria
+
+THUMBNAIL: out/thumbnail.png ("#6 / IN THE / WORLD" next to Uttar Pradesh highlighted in amber on India's map)
+
+DESCRIPTION
+Census workers are going door to door across Uttar Pradesh right now. The government's latest projection says about 241 million people live there: if UP were a country, it would be the sixth most populous on Earth.
+
+In our states video we found that Uttar Pradesh is almost exactly the size of Britain. This time we count the people. Inside: why UP's census count is happening now (1 Dec 2026 to 4 Jan 2027, earlier than the rest of India); where UP would rank among the world's countries; UP at true size on the map against Nigeria, Brazil, Russia, Pakistan and Bangladesh; Germany, the UK and France combined (still short); how crowded UP really is (about 1,000 people per km²); country twins for Bihar, Maharashtra, West Bengal, Madhya Pradesh, Rajasthan, Tamil Nadu and Gujarat; and the honest catch: these are projections, and the census could change them.
+
+Will the census find more or fewer than 241 million people in Uttar Pradesh? Write your guess in the comments, with your own state and its country twin.
+
+Subscribe to True Scale for more of the world at its real size.
+
+CHAPTERS
+0:00 If UP were a country: #6 in the world
+0:25 Last time area, today people
+0:54 Why UP's census is happening now
+1:39 How many people live in UP?
+2:15 The world's most populous countries
+2:47 UP vs Nigeria and Brazil
+3:17 UP vs Russia
+3:39 Pakistan and Bangladesh
+4:08 Germany + UK + France: still short
+4:35 Same size as Britain, 3.5× the people
+4:57 How crowded is Uttar Pradesh?
+5:37 UP vs the USA, Canada and Australia
+6:00 Bihar, Maharashtra and West Bengal
+6:30 Closer twins: Rajasthan = Germany
+6:57 Who's growing fastest
+7:28 The honest catch
+7:58 More or fewer than 241 million?
+
+SOURCES
+- StatisticsTimes, "Population of Uttar Pradesh" (Census 2001 and 2011 counts; Technical Group projections 2025 = 241,265,000, 2026 = 243,466,000, 2036 = 259,459,000; growth 0.91% in 2026; share of India 19.57% in 1901, 16.50% in 2011): https://statisticstimes.com/demographics/india/uttar-pradesh-population.php
+- StatisticsTimes, "Indian states by population" (Technical Group projections for 2025 and 2026; Bihar's 1.38% growth the highest): https://statisticstimes.com/demographics/india/indian-states-population.php
+- Report of the Technical Group on Population Projections 2011-2036 (National Commission on Population, Govt of India), as cited by both pages above.
+- NITI Aayog, "Macro and Fiscal Brief: Uttar Pradesh" (March 2025): area 240,928 km², 7.3% of India; density 958 per km² (2021 projection) vs 415 for India; urban 24.0% (2023 projection); about 17% of India's population: https://www.niti.gov.in/sites/default/files/2025-07/Macro-and-Fiscal-Landscape-of-the-State-of-Uttar-Pradesh-1.pdf
+- Encyclopaedia Britannica, "List of the populations of the world's countries, dependencies, and territories" (2025 estimates): https://britannica.com/topic/list-of-the-populations-of-the-worlds-countries-dependencies-and-territories-2156538
+- Deccan Herald (1 Dec 2026), "Census 2027: Door-to-door data collection begins in poll-bound states" (UP field work to 4 Jan 2027, revisional round 5-9 Jan, reference date 00:00 on 5 Jan 2027, mobile app): https://www.deccanherald.com/india/census-2027-door-to-door-data-collection-begins-in-poll-bound-states-4238153
+- Orissa Post / PTI (5 Sep 2026), "Census population enumeration in 4 poll-bound states from Dec 1, 2026 to Jan 4, 2027" (reason: elections; self-enumeration 16-30 Nov): https://www.orissapost.com/census-population-enumeration-in-4-poll-bound-states-from-dec-1-2026-to-jan-4-2027/
+- The Pioneer (30 Oct 2026), "Population census from Jan 25 to Feb 28, 2027, reference date March 1": https://dailypioneer.com/india/population-census-from-jan-25-to-feb-28-2027-reference-date-march-1
+- UP-UK area match: MoSPI (UP 240,928 km²) and Britannica (UK 242,500 km²), as used in True Scale 013.
+- Maps: Natural Earth; India shown with its official boundary. Shapes are moved without stretching, so sizes are true. Ratios and differences (6th place, 3.5×, 1.66×, 70%, 22 million short, about 1,000 per km²) are calculated from the figures above, comparing UP's 2025 projection with Britannica's 2025 country estimates.
+
+TAGS / KEYWORDS
+uttar pradesh population, up population 2026, if uttar pradesh was a country, uttar pradesh vs countries, uttar pradesh vs world, indian states vs countries, census 2027, census 2027 uttar pradesh, most populous state in india, india population, bihar population, indian states population comparison, population density uttar pradesh, up vs brazil, up vs pakistan, true size map, india geography, true scale
+
+HASHTAGS
+#UttarPradesh #Census2027 #India #Population #TrueScale
+
+SUGGESTED PUBLISH TIME
+Monday 7 Dec 2026, 6:00-7:00 PM IST (032 was suggested for Fri 4 Dec). The census count in UP runs until 4 Jan, so the news hook stays live all month; Sunday 6 Dec, 11 AM-12 PM IST also works. (No audience-time data yet.)
+
+CATEGORY: Education
+MADE FOR KIDS: No
+Altered or synthetic content: narration is AI voice; all visuals are maps/charts (no realistic people or events).
+
+DOUBLE-CHECK BEFORE UPLOAD
+- Britannica's 2025 list puts China slightly ahead of India; the UN puts India ahead. The video avoids ranking them ("after China and India, both about 1.4 billion").
+- UP's numbers are projections from the 2011 census; the video says so twice.
