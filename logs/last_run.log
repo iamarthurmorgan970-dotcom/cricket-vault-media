@@ -1,12 +1,9 @@
-started: 2026-12-02 23:07:01 UTC
-total 147372
-drwxr-xr-x  2 runner runner      4096 Dec  2 23:07 .
-drwxrwxrwt 12 root   root        4096 Dec  2 23:07 ..
--rw-r--r--  1 runner runner 150530217 Dec  2 23:07 all.zip
--rw-r--r--  1 runner runner    367679 Dec  2 23:07 recent.zip
-Today 2026-12-02; recent data: recent.zip
-Worm candidates since 2026-11-27: 1
-  rendered thriller-1528709 (60): 12 off 6 to win… can AUS do it? 😳 ENG vs AUS last over
-Players index: 3149 players
-Ready to schedule: 3 ['card-fastest-odi-double-hundreds', 'card-best-odi-figures-vaas-8-19', 'thriller-1528709']
-finished: 2026-12-02 23:07:59 UTC; render step outcome: success
+started: 2026-12-04 02:20:50 UTC
+total 368
+drwxr-xr-x  2 runner runner   4096 Dec  4 02:20 .
+drwxrwxrwt 13 root   root     4096 Dec  4 02:20 ..
+-rw-r--r--  1 runner runner 367679 Dec  4 02:20 recent.zip
+Today 2026-12-04; recent data: recent.zip
+Worm candidates since 2026-11-29: 0
+Ready to schedule: 2 ['card-fastest-odi-double-hundreds', 'card-best-odi-figures-vaas-8-19']
+finished: 2026-12-04 02:21:02 UTC; render step outcome: success
