@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "MOST RUNS IN ONE OVER IN MEN'S T20IS",
+  "hook": "39 RUNS IN ONE OVER: 6 SIXES + 3 NO-BALLS",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "T20I",
+  "data_through": "2026-12-05",
+  "highlight": "Darius Visser",
+  "footnote": "Source: ICC & Al Jazeera, 20 Aug 2024",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Darius Visser",
+      "display": "Darius Visser",
+      "team": "SAM",
+      "value": "39",
+      "detail": "OFF NIPIKO · v VANUATU · APIA 2024",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Yuvraj Singh",
+      "display": "Yuvraj Singh",
+      "team": "IND",
+      "value": "36",
+      "detail": "OFF BROAD · v ENGLAND · 2007",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Kieron Pollard",
+      "display": "Kieron Pollard",
+      "team": "WI",
+      "value": "36",
+      "detail": "OFF DANANJAYA · v SRI LANKA · 2021",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Dipendra Singh Airee",
+      "display": "Dipendra Singh Airee",
+      "team": "NEP",
+      "value": "36",
+      "detail": "OFF KAMRAN KHAN · v QATAR · 2024",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Nicholas Pooran",
+      "display": "Nicholas Pooran",
+      "team": "WI",
+      "value": "36",
+      "detail": "OFF OMARZAI · v AFGHANISTAN · 2024",
+      "in_progress": false
+    }
+  ]
+}

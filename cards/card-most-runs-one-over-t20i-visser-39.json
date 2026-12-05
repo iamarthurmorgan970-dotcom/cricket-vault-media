@@ -1,0 +1,15 @@
+{
+ "title": "Most runs in one over in men's T20Is",
+ "hook": "39 RUNS IN ONE OVER: 6 SIXES + 3 NO-BALLS",
+ "unit": "RUNS",
+ "format": "T20I",
+ "as_of": "2026-12-05",
+ "rows": [
+  {"rank": 1, "player": "Darius Visser", "team": "SAM", "value": "39", "detail": "OFF NIPIKO · v VANUATU · APIA 2024", "highlight": true},
+  {"rank": 2, "player": "Yuvraj Singh", "team": "IND", "value": "36", "detail": "OFF BROAD · v ENGLAND · 2007"},
+  {"rank": 2, "player": "Kieron Pollard", "team": "WI", "value": "36", "detail": "OFF DANANJAYA · v SRI LANKA · 2021"},
+  {"rank": 2, "player": "Dipendra Singh Airee", "team": "NEP", "value": "36", "detail": "OFF KAMRAN KHAN · v QATAR · 2024"},
+  {"rank": 2, "player": "Nicholas Pooran", "team": "WI", "value": "36", "detail": "OFF OMARZAI · v AFGHANISTAN · 2024"}
+ ],
+ "footnote": "Source: ICC & Al Jazeera, 20 Aug 2024"
+}
