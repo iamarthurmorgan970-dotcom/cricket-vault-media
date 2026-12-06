@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "FASTEST FIVE-WICKET HAULS IN MEN'S ODIS",
+  "hook": "5 WICKETS IN 16 BALLS: THE ODI RECORD",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "ODI",
+  "data_through": "2026-12-06",
+  "highlight": "Mohammed Siraj",
+  "footnote": "Source: ESPNcricinfo, 29 Jul 2025 & ICC · balls to 5th wicket",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Mohammed Siraj",
+      "display": "Mohammed Siraj",
+      "team": "IND",
+      "value": "16",
+      "detail": "6/21 · v SRI LANKA · ASIA CUP FINAL 2023",
+      "in_progress": false
+    },
+    {
+      "rank": 1,
+      "player": "Chaminda Vaas",
+      "display": "Chaminda Vaas",
+      "team": "SL",
+      "value": "16",
+      "detail": "HAT-TRICK FIRST 3 BALLS · v BAN · 2003 WC",
+      "in_progress": false
+    },
+    {
+      "rank": 1,
+      "player": "Ali Khan",
+      "display": "Ali Khan",
+      "team": "USA",
+      "value": "16",
+      "detail": "7/32 · v JERSEY · WINDHOEK 2023",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Ryan Burl",
+      "display": "Ryan Burl",
+      "team": "ZIM",
+      "value": "18",
+      "detail": "5/10 · v AUSTRALIA · TOWNSVILLE 2022",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Aryan Dutt",
+      "display": "Aryan Dutt",
+      "team": "NED",
+      "value": "18",
+      "detail": "6/34 · v NAMIBIA · KIRTIPUR 2024",
+      "in_progress": false
+    }
+  ]
+}

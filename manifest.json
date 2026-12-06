@@ -928,19 +928,43 @@
       "created": "2026-12-05",
       "priority": 80,
       "expires": null,
-      "status": "ready",
+      "status": "scheduled",
       "file": "shorts/ready/card-most-runs-one-over-t20i-visser-39.mp4",
       "facts_file": "shorts/ready/card-most-runs-one-over-t20i-visser-39.json",
       "suggested_title": "39 runs in ONE over 🤯 A Samoan batter broke Yuvraj's 36, the T20I record",
       "verified": true,
       "wow": "Samoa's Darius Visser hit 39 off one Nalin Nipiko over v Vanuatu (Apia, 20 Aug 2024): six sixes plus three no-balls, beating the 36 shared by Yuvraj, Pollard, Airee and Pooran.",
-      "notes": "5 Dec: rows exactly as Al Jazeera's table 'Most runs in one over by an individual batsman – men's T20 Internationals' (20 Aug 2024): 39 Visser (Samoa) v VAN 2024; 36 Yuvraj v ENG 2007; 36 Pollard v SL 2021; 36 Airee v QAT 2024; 36 Pooran v AFG 2024. ICC (20 Aug 2024): bowler Nalin Nipiko, Garden Oval No.2 Apia, 15th over, 'six sixes and was helped with three no balls'. Bowlers for the 36s (Broad, Dananjaya, Kamran Khan, Omarzai) from The Cricket Panda list (9 Sep 2025), Broad/Dananjaya also Olympics.com. Panda's 2025 list still has 39 as the top, next 36 (also Manan Bashir, Bulgaria 2025, and Rohit+Rinku combined 2024: left off, tied at 36 / not one batter). Wikipedia (Visser): 'shattered the world record'. No newer 37+ T20I over found in Dec 2026 searches. Rendered as CRICKET RECORD #26: re-render if not the next card posted.",
+      "notes": "5 Dec: rows exactly as Al Jazeera's table 'Most runs in one over by an individual batsman – men's T20 Internationals' (20 Aug 2024): 39 Visser (Samoa) v VAN 2024; 36 Yuvraj v ENG 2007; 36 Pollard v SL 2021; 36 Airee v QAT 2024; 36 Pooran v AFG 2024. ICC (20 Aug 2024): bowler Nalin Nipiko, Garden Oval No.2 Apia, 15th over, 'six sixes and was helped with three no balls'. Bowlers for the 36s (Broad, Dananjaya, Kamran Khan, Omarzai) from The Cricket Panda list (9 Sep 2025), Broad/Dananjaya also Olympics.com. Panda's 2025 list still has 39 as the top, next 36 (also Manan Bashir, Bulgaria 2025, and Rohit+Rinku combined 2024: left off, tied at 36 / not one batter). Wikipedia (Visser): 'shattered the world record'. No newer 37+ T20I over found in Dec 2026 searches. Rendered as CRICKET RECORD #26: re-render if not the next card posted. 6 Dec: scheduled via Metricool Sun 17:30 IST as CRICKET RECORD #26 (6/20 Dec).",
       "sources": [
         "https://www.icc-cricket.com/news/39-runs-scored-from-one-over-as-samoa-batter-breaks-international-record",
         "https://www.aljazeera.com/sports/2024/8/20/cricket-samoas-visser-breaks-mens-t20i-record-with-39-runs-in-one-over",
         "https://www.thecricketpanda.com/most-runs-off-an-over-in-t20i/",
         "https://en.wikipedia.org/wiki/Darius_Visser",
         "https://www.outlookindia.com/sports/cricket/darius-visser-39-run-blitzkrieg-records-samoan-broke-in-single-over"
+      ],
+      "title": "39 runs in ONE over 🤯 A Samoan batter broke Yuvraj's 36, the T20I record",
+      "scheduled_for": "2026-12-06T17:30:00+05:30",
+      "metricool_id": 456010269
+    },
+    {
+      "id": "card-fastest-odi-five-fors-siraj-16",
+      "kind": "card",
+      "created": "2026-12-06",
+      "priority": 80,
+      "expires": null,
+      "status": "ready",
+      "file": "shorts/ready/card-fastest-odi-five-fors-siraj-16.mp4",
+      "facts_file": "shorts/ready/card-fastest-odi-five-fors-siraj-16.json",
+      "suggested_title": "5 wickets in 16 balls 🤯 Siraj shares the fastest ODI five-for ever, with Vaas and a USA bowler",
+      "verified": true,
+      "wow": "The fastest five-wicket haul in ODI history (16 balls) is a three-way tie: Siraj in the 2023 Asia Cup final (SL 50 all out), Vaas in 2003, and USA's Ali Khan v Jersey.",
+      "notes": "6 Dec: ESPNcricinfo Ask Steven (Steven Lynch, 29 Jul 2025, via espn.ph mirror of cricinfo story 1497135): 'Three bowlers have taken their fifth wicket of an ODI innings with their 16th ball': Vaas v Ban 2003 WC (hat-trick with first three balls of the match), Siraj v SL Colombo 2023, Ali Khan v Jersey Windhoek 2023; Burl and Aryan Dutt 'five wickets with their first 18 balls'; Cassell 19, van der Gugten 20; caveat no ball-by-ball for all games. ESPNcricinfo stats (Sep 2023): Siraj 6 for 21, SL 50 all out, 16 balls joint-fastest. ESPNcricinfo Lynch 26 Sep 2023: Ali Khan finished 7 for 32. ICC 19 Feb 2024: Dutt 6/34 v Namibia, Kirtipur, 5/12 in first 18 balls. Sportskeeda (2023): Burl 5/10 v Australia, Townsville (third ODI, 2022). Dec 2026 searches found nothing faster than 16 balls. Rendered as CRICKET RECORD #27: re-render if not the next card posted.",
+      "sources": [
+        "https://www.espn.ph/cricket/story/_/id/45846943/which-player-taken-fastest-five-odis-balls-bowled",
+        "https://www.espncricinfo.com/story/mohammed-siraj-records-and-stats-in-the-asia-cup-final-against-sri-lanka-1398902",
+        "https://www.espncricinfo.com/story/who-has-taken-the-quickest-five-for-in-an-odi-1399909",
+        "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-league-2/news/dutchman-dutt-breaks-records-as-spinner-knocks-over-namibia-in-nepal",
+        "https://www.sportskeeda.com/cricket/5-fastest-five-wicket-hauls-odis-since-2001-ft-mohammed-siraj"
       ]
     }
   ]
