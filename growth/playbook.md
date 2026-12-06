@@ -6,61 +6,53 @@ from the channel's real numbers: rules, the evidence for each, and what's being 
 ## How the Shorts algorithm judges us (what we optimise)
 
 1. **Stayed rate**: engaged views ÷ views. YouTube counts a "view" from the first frame, so this is the
-   share of people who saw the Short in their feed and didn't swipe away. This is the #1 signal.
-2. **Average % viewed**: above 80% is good; above 100% means people rewatch (loops).
-3. **Engagement per view**: likes, comments, shares, subscribers gained.
+   share of people who saw the Short in their feed and didn't swipe away. This is the #1 signal, and it shows:
+   the 8 cards that kept 24%+ averaged 889 views; the 7 under 19% averaged 465 (17 cards, 8 Nov-3 Dec).
+2. **Average % viewed**: above 80% is good; above 100% means people rewatch (loops). Our cards average ~170%.
+3. **Engagement per view**: likes, comments, shares, subscribers gained. Our weak spot (see below).
 4. **Consistency**: one Short a day, at the time our audience is on.
 
-94% of our views come from the Shorts feed (2,882 of 3,074 in 28 days), 6% from search. Winning the feed is the job.
+28 days to 6 Dec: 11,951 views. 88% from the Shorts feed (10,518, 23% stayed), 10% from search (1,230, up from 6%).
 
 ## Current rules
 
+- **Famous names beat obscure ones** (rule, 16 cards). Records led by an unknown player or minnow team
+  (Akash/Meghalaya, Ivory Coast 7, Yeshey/Bhutan, Priandana/Indonesia, Zimbabwe-USA 35) kept 16.7% and got
+  548 views per post; the 11 led by a star or a big Test nation (McGrath, Laker, Bumrah, Misbah, Brook, WI 27...)
+  kept 25.1% and got 796. If the record-holder is obscure, only use it when a star is in rows 2-5 AND in the title.
 - **The whole point must be readable in frame 1.** No empty charts, zeros or dashes counting up.
-  Evidence (5 videos): three 17-20s build-ups kept 12-13% of feed viewers; two finished-ranking cards 21% and 30%.
-- **Post one Short every day** (Deepak, 16 Nov). Gap days get almost nothing: 6 Nov 37 views,
-  10 Nov 46, vs 200-1,067 on most days a new Short went out. Exception seen: 14 Nov got 289 because
-  the 13 Nov McGrath card was still being pushed. Metricool posts up to 20 a month (all 20 used by
-  26 Nov); past that, the daily task sends Deepak the video and upload text to upload himself.
-- **Cards fill the screen: 5 rows is the target, never 2** (rule, 5 cards; channel-day views, not
-  per-video). 5-row cards had the three best launch days: Rabada 1,067 (4 Nov), McGrath 598 (13 Nov),
-  Akash 515 (8 Nov). 2-row cards were the two weakest card days: Arshdeep 204-322, Abhishek 38-126.
-  cricket_videos.py allows 3-5; use 5 whenever 5 verified rows exist.
-- **Record cards over comparisons.** Comparisons are parked (Deepak, 13 Nov). Evidence (8 Nov, 2 cards
-  vs 3 others): cards 23% stayed and 100-200% viewed; build-up comparisons 13% and 53-77%.
-- **The number in the hook must be small and instantly felt.** "11 balls", "19 times", "7 all out"
-  beat "1,024 balls", which the viewer has to think about. Early signal (Abhishek 2,000-run card).
-- **Short and loopable wins.** 6-second cards were watched 1-2 times over (Rabada 200%, Arshdeep 101%).
-- **The fact must survive "no way!".** Big, simple gaps or all-time records only.
-- **Match Shorts must be fresh** (within a day of the match). The week-old thriller was our worst.
-- **Every caption ends with a debate question; the first comment asks a different pick-a-side
-  question.** Still unproven: comments and shares have been 0 in every measured week.
-- **Titles: put the record or the big number in the first 5 words.** House style, not a proven rule.
-- **India-only is not required.** Best launch days: Rabada (SA), McGrath v Atherton (Aus/Eng), a
-  Meghalaya first-class record. The two India T20I cards (Arshdeep, Abhishek) were the weakest.
+  Evidence (5 videos): build-ups kept 12-13%; finished-ranking cards 21-30%.
+- **6-second record cards, 5 ranked rows, never 2.** Cards average 170% viewed (watched ~1.7 times). The only
+  2-row card since 8 Nov (Abhishek 2,000 runs) got 95 views. Comparisons stay parked (13% stayed, 53-79% viewed).
+- **Post one Short every day.** The 27-30 Nov manual uploads never showed up in YouTube Analytics for this
+  channel, and the views earned by that week's Shorts fell to 2,798 from 4,752. Missed days cost real views.
+- **The fact must survive "no way!".** Big, simple gaps or all-time records only. A small number helps
+  ("21 balls", "35 off one over") but does not rescue an obscure name (Ivory Coast "7 all out": 17%).
+- **India-only is not required.** Non-India records: 811 views/post, 23.7% stayed (9); India: 538, 22.3% (8).
+- **Titles: the record or big number in the first 5 words.** House style (every card does it), not tested.
+- **Match Shorts must be fresh** (within a day). The week-old thriller was our worst.
+- **Comments and shares are ~zero.** Every Short shows exactly 1 comment, almost certainly our own pinned
+  first comment; 2 shares and 2 subscribers in 11,951 views. Keep the debate question + first comment, but
+  nothing yet proves they work.
 
 ## Content mix for next week
 
-- Every post a 6s record card with 5 ranked rows. Ready now: McCullum's 54-ball Test hundred in his final
-  match. Both ready cards from last week (fastest ODI 100s, Sooryavanshi) went out 23-27 Nov.
-- Lead with the smallest, most shocking number. Old all-time records (Laker, McGrath) and minnow
-  records (Ivory Coast 7, Yeshey 8/7) are both fair game; we can't yet say which does better.
-- Comparisons stay parked; if one is unparked, use the 6s `versus` result card only.
+- Every post a 6s, 5-row record card about a star or an all-time Test/ODI record.
+- Ready and on-rule: Siraj/Vaas fastest ODI five-fors (#27). Deprioritise minnow-led cards (Visser/Samoa went out 6 Dec).
+- Lead with the smallest, most shocking number about a famous name. A twist on a famous name worked twice
+  ("Bumrah holds the Test record, not Lara" 29%, "Misbah, not Warner or Stokes" 27%).
 
 ## Being tested
 
-- Posting time: posts per slot so far: 13:00 = 6, 17:30 = 5, 19:30 = 8 (5 before the card era), 21:30 = 5.
-  Every slot has enough posts; none can be judged until per-video data returns (see History). 29 Nov
-  rotation gives each slot weekdays it has had least. Decide on stayed rate + views in first 48h.
-- **Numbered series (from 30 Nov, Deepak OK'd 29 Nov).** Every card is "Cricket Record #N", counting all
-  cards ever posted (19 by 29 Nov, so the next is #20; count kind "card" in schedule_log.json + 1). On the
-  card: `--follow-text "CRICKET RECORD #N · A NEW ONE EVERY DAY"` (replaces "Follow for more cricket
-  records", which took subs 0 -> 7 by 16 Nov, then no data). Not in the YouTube title: the number stays first.
-  Judge on subscribers per 1,000 views vs the 19 earlier cards (about 1 per 850 views up to 16 Nov).
-- **On-screen question and "guess the #1" reveal**: need template changes (report 2026-11-29, proposals
-  6-7). Until then: the pinned first comment asks viewers to guess or name a player who belongs on the
-  list, not pick-a-side; judge on comments per post (0 so far).
-- Old-record vs recent-record vs minnow-record cards: 13 cards posted 15-29 Nov, none measured yet.
-- Teen-prodigy hook ("A 15-year-old...", 23 and 26 Nov): 2 posts, no data yet.
+- **Posting time: locked 6 Dec** to 17:30 (Mon/Fri/Sun) and 19:30 (Tue/Thu/Sat); Wed 21:30 is the ongoing
+  test slot. 13:00 dropped (worst on views and stayed, but 3 of its 5 posts were obscure records: low confidence).
+- **Numbered series ("Cricket Record #N", from #20 on 30 Nov).** 3 measured (#21-23): 17.4% stayed,
+  440 views/post, 0 subs vs 24.5%/800 for the 12 cards before. Early signal only: #21 was a minnow record,
+  #22-23 are 3-4 days old, and frame 1 is otherwise identical. Judge again 13 Dec; drop if still behind.
+- **Famous-name twist hook** ("X holds it, not Y"): 2 of 3 above 27%; the miss was a minnow (Priandana 17%).
+- **Teen-prodigy hook** (Sooryavanshi): 2 posts, 24.9% and 21.2%: about average. Not a special lever.
+- **On-screen question / "guess the #1" reveal**: need template changes (proposals 6-7, 29 Nov). Until then the
+  first comment asks viewers to name a player; judge on viewer comments (0 so far).
 
 ## History
 
@@ -68,5 +60,6 @@ from the channel's real numbers: rules, the evidence for each, and what's being 
 - 8 Nov 2026: 3,068 views (+1,460), 0 subs. Stayed 18% (cards 23%, others 13%). Added records > comparisons.
 - 15-16 Nov 2026: views 1,197 (7-12 Nov) vs 3,122; first 7 subs. Daily posting + 3-5 row cards (Deepak OK'd).
 - 22 Nov 2026: 0 vidIQ credits; Metricool stuck. McGrath 598 + 289. "5 rows" made a rule.
-- 29 Nov 2026: blind again: 0 vidIQ credits (renew 30 Nov 23:54 UTC), Metricool still stuck at 14 Nov views /
-  16 Nov subs (7). 13 Shorts unmeasured. Rules unchanged; new time rotation. Deepak OK'd numbered-series test.
+- 29 Nov 2026: blind again (0 credits, Metricool frozen). Rules unchanged; Deepak OK'd numbered-series test.
+- 6 Dec 2026: first per-video data in 4 weeks. 11,951 views/28d. New rule: famous names (25% stayed) beat obscure
+  (17%). Times locked 17:30 + 19:30, Wed 21:30 test, 13:00 dropped. 27-30 Nov uploads missing from YouTube data.

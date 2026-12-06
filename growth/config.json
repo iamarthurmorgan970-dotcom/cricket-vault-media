@@ -1,25 +1,26 @@
 {
   "_note": "Read by the daily task (posting time) and rewritten by the weekly review. Times are IST (Asia/Kolkata), 24h.",
-  "updated": "2026-11-29",
-  "default_time_ist": "19:30",
+  "updated": "2026-12-06",
+  "default_time_ist": "17:30",
   "post_times_ist": {
-    "Mon": "13:00",
-    "Tue": "17:30",
+    "Mon": "17:30",
+    "Tue": "19:30",
     "Wed": "21:30",
     "Thu": "19:30",
-    "Fri": "13:00",
-    "Sat": "21:30",
+    "Fri": "17:30",
+    "Sat": "19:30",
     "Sun": "17:30"
   },
   "time_test": {
-    "status": "testing",
+    "status": "locked",
     "slots": [
-      "13:00",
       "17:30",
-      "19:30",
-      "21:30"
+      "19:30"
     ],
-    "why": "13:00 = Indian lunch break; 17:30 = Indian commute + UK lunchtime; 19:30 = Indian prime time (baseline); 21:30 = late Indian evening + UK afternoon. 29 Nov: posts per slot: 13:00 = 6 (Sun 8, Tue 17, Wed 18, Sat 21, Thu 26, Sun 29 Nov), 17:30 = 5 (Mon 9, Thu 19, Fri 20, Wed 25, Sat 28 Nov), 19:30 = 8 (31 Oct-4 Nov, Fri 13, Mon 23, Fri 27 Nov), 21:30 = 5 (Sat 7, Wed 11, Sun 15, Sun 22, Tue 24 Nov). 27-29 Nov were manual uploads, so their real publish times may differ. Still no per-video data (0 vidIQ credits until 30 Nov 23:54 UTC; Metricool views stuck at 14 Nov), so nothing can be locked. New rotation puts each slot on weekdays it has had least: 13:00 Mon/Fri, 17:30 Tue/Sun, 19:30 Thu, 21:30 Wed/Sat. Lock once per-video stayed rate and 48h views exist for 3+ posts per slot.",
-    "decide_by": "views and engaged views in each video's first 48 hours"
+    "test_slot": {
+      "Wed": "21:30"
+    },
+    "why": "Locked 6 Dec from vidIQ per-video data (8 Nov-6 Dec, record cards with 3+ days of data). Engaged views per post: 17:30 = 217 (4 posts, 906 views/post, 23.9% stayed), 19:30 = 171 (3 posts, 722 views/post, 23.7%), 21:30 = 148 (5 posts, 586 views/post, 25.2%), 13:00 = 113 (5 posts, 575 views/post, 19.7%). 17:30 and 19:30 win on views; 21:30 keeps viewers best but reaches fewer, so it stays as the Wed test slot; 13:00 dropped. Low-to-moderate confidence: 3-5 posts per slot, and 3 of the 5 13:00 posts were obscure-name records, which do worse at any time. Re-open the test if the Wed 21:30 slot beats both locked slots over 3+ posts.",
+    "decide_by": "engaged views per post (views x stayed rate) once each post has 3+ days of data"
   }
 }
