@@ -1,9 +1,9 @@
-started: 2026-12-05 09:33:51 UTC
+started: 2026-12-06 09:13:30 UTC
 total 276
-drwxr-xr-x  2 runner runner   4096 Dec  5 09:34 .
-drwxrwxrwt 13 root   root     4096 Dec  5 09:34 ..
--rw-r--r--  1 runner runner 271092 Dec  5 09:34 recent.zip
-Today 2026-12-05; recent data: recent.zip
-Worm candidates since 2026-11-30: 0
-Ready to schedule: 2 ['card-fastest-odi-double-hundreds', 'card-most-runs-one-over-t20i-visser-39']
-finished: 2026-12-05 09:34:04 UTC; render step outcome: success
+drwxr-xr-x  2 runner runner   4096 Dec  6 09:13 .
+drwxrwxrwt 13 root   root     4096 Dec  6 09:13 ..
+-rw-r--r--  1 runner runner 271092 Dec  6 09:13 recent.zip
+Today 2026-12-06; recent data: recent.zip
+Worm candidates since 2026-12-01: 0
+Ready to schedule: 2 ['card-fastest-odi-double-hundreds', 'card-fastest-odi-five-fors-siraj-16']
+finished: 2026-12-06 09:13:45 UTC; render step outcome: success
