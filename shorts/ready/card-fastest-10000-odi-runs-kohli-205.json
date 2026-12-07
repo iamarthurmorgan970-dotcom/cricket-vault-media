@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "FASTEST TO 10,000 RUNS IN MEN'S ODIS",
+  "hook": "KOHLI 205 INNINGS: INDIA HOLD THE TOP 4",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "ODI",
+  "data_through": "2026-12-07",
+  "highlight": "Virat Kohli",
+  "footnote": "Source: ESPNcricinfo via Wikipedia; cricket.com.au, 24 Oct 2018",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Virat Kohli",
+      "display": "Virat Kohli",
+      "team": "IND",
+      "value": "205",
+      "detail": "54 INNINGS FEWER THAN SACHIN · 2018",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Rohit Sharma",
+      "display": "Rohit Sharma",
+      "team": "IND",
+      "value": "241",
+      "detail": "REACHED IT IN 2023 · v SRI LANKA",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "Sachin Tendulkar",
+      "display": "Sachin Tendulkar",
+      "team": "IND",
+      "value": "259",
+      "detail": "18,426 ODI RUNS IN ALL",
+      "in_progress": false
+    },
+    {
+      "rank": 4,
+      "player": "Sourav Ganguly",
+      "display": "Sourav Ganguly",
+      "team": "IND",
+      "value": "263",
+      "detail": "11,363 ODI RUNS IN ALL",
+      "in_progress": false
+    },
+    {
+      "rank": 5,
+      "player": "Ricky Ponting",
+      "display": "Ricky Ponting",
+      "team": "AUS",
+      "value": "266",
+      "detail": "FASTEST NON-INDIAN",
+      "in_progress": false
+    }
+  ]
+}
