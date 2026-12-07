@@ -445,6 +445,18 @@
    "angle": "Bhedaghat marble rocks, Pachmarhi, Mandu, Orchha, Khajuraho less-known temples, Chitrakote falls ('Niagara of India' claim\u2014phrase carefully).",
    "visual_ideas": "Central India zoom.",
    "status": "planned"
+  },
+  {
+   "n": 45,
+   "slug": "045-world-time-zones",
+   "series": "True Scale (world)",
+   "title": "Why the World's Time Zones Make No Sense",
+   "angle": "15-degree ideal vs real zones: local solar time, railway time (1840s/1880/1883), UTC-12 to +14, half/quarter-hour offsets, France's 12 zones, Russia's spread, China on one clock (Akto vs Fuyuan sunrise), India's IST across 29 degrees (Bagan Time, second-zone debate), Spain/France on CET, Kiribati's 1994 date-line move, Samoa skipping 30 Dec 2011, how New Year sweeps the globe (Kiritimati first, Niue/American Samoa last).",
+   "visual_ideas": "Ideal 15-degree stripes, Pacific-centred map, sweeping noon/midnight line, clock cards, India official boundary with 82.5E meridian.",
+   "status": "made",
+   "made_on": "2026-12-07",
+   "length": "8:46",
+   "note": "Added 7 Dec: world slot after 023; New Year search season (peak 30-31 Dec); India section ends on the second-time-zone debate."
   }
  ]
 }

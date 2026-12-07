@@ -56,12 +56,17 @@ weaker is an "early signal". Keep it under ~50 lines.
   with that callback) plus a live news line in the first sentence (UP's census count under way, 1 Dec-4 Jan). Compare
   023's CTR and views/day with 013, and check whether 013 gets suggested traffic from 023 (end-screen pair).
 - Guessing-game comment prompt (023: "more or fewer than 241 million?") vs pick-one and debate prompts.
+- Seasonal calendar hook for a world topic, made three weeks ahead of the search peak (045 time zones: who sees the New
+  Year first, peak 30-31 Dec). Compare its views/day in late Dec with 017/037 and check Search traffic share.
+- World explainer with an India section that ends on a live Indian debate as the comment prompt (045: "a second time
+  zone for India: yes or no?"). Compare comments per 1,000 views with 013/023 and the pick-one prompts.
 - Rock Wonders now has three videos (018 number hook, 028 geology "why", 038 oldest art); no more until numbers
   show whether it beats the median. Earlier note: Rock Wonders had two different formats (018 number hook, 028 geology "why"); India vs World has one
   (013). Give a series more slots only when its videos beat the channel's median CTR and views/day.
 
 ## History
 
+- 7 Dec 2026: still no Studio data (19th run); chose new item 045 Why the world's time zones make no sense for a world slot after 023, New Year search season (peak 30-31 Dec) and a strong India section (one clock across 29 degrees; second-time-zone debate).
 - 4 Dec 2026: still no Studio data (18th run); chose 023 Uttar Pradesh vs the World for an India slot after 032, the live hook of UP's census count (1 Dec 2026-4 Jan 2027, earlier than the rest of India) and 013's population tease; second India vs World test.
 - 3 Dec 2026: still no Studio data (17th run); chose 032 History's biggest empires at true size for a world slot after 040, high evergreen search demand, an India section (Mughals bigger than India today) and the Rome-not-top-ten hook.
 - 2 Dec 2026: still no Studio data (16th run); chose 040 Har Ki Dun vs Deoriatal-Chandrashila for an India slot after 027, peak winter-trek planning, and the honest twist that only Chandrashila is a winter trek (Tungnath closed 6 Nov 2026).

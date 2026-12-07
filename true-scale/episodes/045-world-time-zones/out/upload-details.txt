@@ -1,0 +1,62 @@
+TRUE SCALE 045: Why the World's Time Zones Make No Sense   (length 8:46)
+
+TITLE OPTIONS (best first)
+1. Why the World's Time Zones Make No Sense
+2. Who Sees the New Year First? Time Zones at True Scale
+3. One Clock for All of India: Time Zones Explained
+
+THUMBNAIL: out/thumbnail.png ("DUE SOUTH. / NEXT DAY" with Hawaii on 31 DEC directly above Kiritimati on 1 JAN)
+
+DESCRIPTION
+An island almost directly south of Hawaii celebrates New Year a whole day earlier. Same slice of the planet, a different day.
+
+We put the world's clocks at true scale: why time zones exist at all (thank the railways), why the lines bend around borders and islands, why India is five and a half hours ahead and Nepal five forty-five, why France has more time zones than Russia, how China runs five geographical time zones on one clock, why India keeps one clock across 29 degrees of longitude (and the Assam tea gardens that don't), and how Kiribati and Samoa jumped the date line, including the Friday Samoa skipped in 2011. Then we follow midnight around the world on New Year's Eve, from Kiritimati to American Samoa.
+
+If India got a second time zone, would you want it? Yes or no, tell me in the comments.
+
+Subscribe to True Scale for more of the world at its real size.
+
+CHAPTERS
+0:00 Same longitude, a different day
+0:32 15 degrees = one hour
+0:54 Before time zones: every town on its own sun
+1:19 Railway time and the Day of Two Noons
+1:56 UTC-12 to UTC+14: a 26-hour spread
+2:21 Half-hour and 45-minute time zones
+2:53 Which country has the most time zones?
+3:20 Russia: ten hours inside one country
+3:47 China: five zones, one clock
+4:19 Xinjiang time and the 3.5-hour border jump
+4:48 India: one clock across 29 degrees
+5:18 Calcutta Time, Bombay Time and Bagan Time
+5:44 Should India get a second time zone?
+6:11 Spain and France: in the wrong zone
+6:42 Kiribati moves the date line
+7:20 The day Samoa skipped
+7:49 How New Year's Eve travels
+8:23 Your turn
+
+SOURCES
+- Wikipedia, "Time zone" (UTC-12 to +14; 15 degrees per hour; Greenwich 1675; railway time; GMT legal 1880; 18 Nov 1883 Day of Two Noons, 85% of cities over 10,000 within a year; Nepal +5:45 in 1986; Spain/France on CET; Vigo solar noon 14:41; Afghanistan-China 3.5 h): https://en.wikipedia.org/wiki/Time_zone
+- Wikipedia, "List of time zones by country" (France 12, or 13 with its Antarctic claim; Russia 11; US 11; non-whole-hour offsets): https://en.wikipedia.org/wiki/List_of_time_zones_by_country
+- timeanddate.com, "Which country has the most time zones?" (France 12; Russia 11, UTC+2 to UTC+12, ten on contiguous land; US 11; UK and Australia 9): https://www.timeanddate.com/time/country-with-the-most-time-zones.html
+- Wikipedia, "Time in China" (UTC+8 across five geographical zones; Akto and Fuyuan 1 Jan daylight hours; Xinjiang time; office hours; Wakhjir Pass): https://en.wikipedia.org/wiki/Time_in_China
+- Wikipedia, "Indian Standard Time" (82.5 E near Mirzapur; 1 Jan 1906; Calcutta Time to 1948, Bombay Time to 1955; Bagan Time; 2,933 km and 29 degrees; almost two hours' sunrise difference; proposals and the government's position): https://en.wikipedia.org/wiki/Indian_Standard_Time
+- timeanddate.com, India time zone (UTC+5:30 since 1906, official IST since 1947): https://www.timeanddate.com/time/zone/india
+- Wikipedia, "UTC+14:00" and "Line Islands" (Kiribati's 31 Dec 1994 change; date line moved over 1,000 km; first to see 2000; 26 hours ahead of Baker Island): https://en.wikipedia.org/wiki/UTC%2B14:00 and https://en.wikipedia.org/wiki/Line_Islands
+- Wikipedia, "Time in Samoa" (Friday 30 Dec 2011 skipped; UTC-11 to UTC+13; reasons; American Samoa UTC-11): https://en.wikipedia.org/wiki/Time_in_Samoa
+- National Geographic, "This map shows the first and last places to celebrate the new year" (Kiritimati first, a full day before Hawaii; Niue and American Samoa last inhabited; Baker and Howland): https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line
+- Maps: Natural Earth (India shown with its official boundary). Stripes are the ideal 15-degree zones, not legal boundaries; the date line and midnight line are schematic; pins are approximate. Derived figures (Kaliningrad 8 AM = Kamchatka 6 PM; India's midnight 5.5 h before London's; Samoa vs American Samoa 24 h) are calculated from the offsets above.
+
+TAGS / KEYWORDS
+time zones explained, why time zones exist, who celebrates new year first, first country to see new year, kiribati new year, international date line, samoa skipped a day, france most time zones, china one time zone, india time zone, indian standard time, two time zones india, IST, nepal time zone 5:45, railway time, utc explained, geography facts, true scale, world map explained, new year around the world
+
+HASHTAGS
+#TimeZones #NewYear #Geography #TrueScale #IndianStandardTime
+
+SUGGESTED PUBLISH TIME
+Tuesday 8 Dec 2026, 6:00-7:00 PM IST (or any evening this week). The aim is to be live well before the 30-31 Dec "who sees the New Year first" search peak. If 023 (Uttar Pradesh) hasn't gone up yet, post it first: its census hook ends 4 Jan. (No audience-time data yet.)
+
+CATEGORY: Education
+MADE FOR KIDS: No
+Altered or synthetic content: narration is AI voice; all visuals are maps/charts (no realistic people or events).
