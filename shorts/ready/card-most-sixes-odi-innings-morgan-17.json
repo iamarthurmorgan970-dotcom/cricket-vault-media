@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "MOST SIXES IN ONE MEN'S ODI INNINGS",
+  "hook": "MORGAN 17: MORE THAN ROHIT, AB OR GAYLE",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "ODI",
+  "data_through": "2026-12-08",
+  "highlight": "Eoin Morgan",
+  "footnote": "Source: ACS ODI records; Guinness World Records",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Eoin Morgan",
+      "display": "Eoin Morgan",
+      "team": "ENG",
+      "value": "17",
+      "detail": "148 OFF 71 BALLS · v AFG · 2019 WC",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Rohit Sharma",
+      "display": "Rohit Sharma",
+      "team": "IND",
+      "value": "16",
+      "detail": "209 · v AUSTRALIA · BENGALURU 2013",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "AB de Villiers",
+      "display": "AB de Villiers",
+      "team": "SA",
+      "value": "16",
+      "detail": "149 OFF 44 BALLS · v WI · 2015",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Chris Gayle",
+      "display": "Chris Gayle",
+      "team": "WI",
+      "value": "16",
+      "detail": "215 · v ZIMBABWE · 2015 WC",
+      "in_progress": false
+    },
+    {
+      "rank": 2,
+      "player": "Jaskaran Malhotra",
+      "display": "Jaskaran Malhotra",
+      "team": "USA",
+      "value": "16",
+      "detail": "173* · v PAPUA NEW GUINEA · 2021",
+      "in_progress": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "title": "Most sixes in one men's ODI innings",
+ "hook": "MORGAN 17: MORE THAN ROHIT, AB OR GAYLE",
+ "unit": "SIXES",
+ "format": "ODI",
+ "as_of": "2026-12-08",
+ "rows": [
+  {"rank": 1, "player": "Eoin Morgan", "team": "ENG", "value": "17", "detail": "148 OFF 71 BALLS · v AFG · 2019 WC", "highlight": true},
+  {"rank": 2, "player": "Rohit Sharma", "team": "IND", "value": "16", "detail": "209 · v AUSTRALIA · BENGALURU 2013"},
+  {"rank": 2, "player": "AB de Villiers", "team": "SA", "value": "16", "detail": "149 OFF 44 BALLS · v WI · 2015"},
+  {"rank": 2, "player": "Chris Gayle", "team": "WI", "value": "16", "detail": "215 · v ZIMBABWE · 2015 WC"},
+  {"rank": 2, "player": "Jaskaran Malhotra", "team": "USA", "value": "16", "detail": "173* · v PAPUA NEW GUINEA · 2021"}
+ ],
+ "footnote": "Source: ACS ODI records; Guinness World Records"
+}
