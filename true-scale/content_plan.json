@@ -343,9 +343,11 @@
    "slug": "033-northeast-true-scale",
    "series": "India vs the World (true scale)",
    "title": "The Northeast at True Scale",
-   "angle": "Eight states area/population vs countries, Siliguri Corridor width, international borders share, biodiversity facts.",
+   "angle": "Eight states area/population vs countries, Siliguri Corridor width, international borders share, biodiversity facts. Made with the Hornbill Festival (1-10 Dec 2026) hook; bigger than the UK; 5,484 km border vs ~20-22 km Siliguri Corridor.",
    "visual_ideas": "India map zoom, true-size moves.",
-   "status": "planned"
+   "status": "made",
+   "made_on": "2026-12-08",
+   "length": "8:13"
   },
   {
    "n": 34,

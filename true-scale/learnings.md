@@ -60,12 +60,17 @@ weaker is an "early signal". Keep it under ~50 lines.
   Year first, peak 30-31 Dec). Compare its views/day in late Dec with 017/037 and check Search traffic share.
 - World explainer with an India section that ends on a live Indian debate as the comment prompt (045: "a second time
   zone for India: yes or no?"). Compare comments per 1,000 views with 013/023 and the pick-one prompts.
+- India vs the World now has three videos (013 state areas, 023 UP population, 033 Northeast region); it is the first
+  series that can yield a rule on its own once Studio numbers arrive. Compare its median CTR and views/day with the rest.
+- Festival-week news hook for an India region video (033: Hornbill Festival 1-10 Dec, made on day 8, payoff scene at the
+  end) and a "bigger than the UK" overlay thumbnail (UK at true size over the region). Compare CTR with 017/037.
 - Rock Wonders now has three videos (018 number hook, 028 geology "why", 038 oldest art); no more until numbers
   show whether it beats the median. Earlier note: Rock Wonders had two different formats (018 number hook, 028 geology "why"); India vs World has one
   (013). Give a series more slots only when its videos beat the channel's median CTR and views/day.
 
 ## History
 
+- 8 Dec 2026: still no Studio data (20th run); chose 033 The Northeast at True Scale for an India slot after 045, the Hornbill Festival (1-10 Dec) hook and a clean bigger-than-the-UK contrast; India vs World reaches three videos.
 - 7 Dec 2026: still no Studio data (19th run); chose new item 045 Why the world's time zones make no sense for a world slot after 023, New Year search season (peak 30-31 Dec) and a strong India section (one clock across 29 degrees; second-time-zone debate).
 - 4 Dec 2026: still no Studio data (18th run); chose 023 Uttar Pradesh vs the World for an India slot after 032, the live hook of UP's census count (1 Dec 2026-4 Jan 2027, earlier than the rest of India) and 013's population tease; second India vs World test.
 - 3 Dec 2026: still no Studio data (17th run); chose 032 History's biggest empires at true size for a world slot after 040, high evergreen search demand, an India section (Mughals bigger than India today) and the Rome-not-top-ten hook.
