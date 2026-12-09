@@ -998,17 +998,42 @@
       "created": "2026-12-08",
       "priority": 80,
       "expires": null,
-      "status": "ready",
+      "status": "scheduled",
       "file": "shorts/ready/card-most-sixes-odi-innings-morgan-17.mp4",
       "facts_file": "shorts/ready/card-most-sixes-odi-innings-morgan-17.json",
       "suggested_title": "17 sixes in ONE ODI innings 🤯 Eoin Morgan holds the record, not Rohit, AB de Villiers or Gayle",
       "verified": true,
       "wow": "The ODI record for sixes in an innings is Eoin Morgan's 17 (v Afghanistan, 2019 World Cup), one more than Rohit Sharma, AB de Villiers and Chris Gayle, who all stopped at 16: a famous-name twist.",
-      "notes": "8 Dec: ACS ODI 'Most sixes in an individual innings' table: Morgan 17 (148, v Afg, Manchester 2019); 16: Rohit 209 v Aus Bangalore 2013/14, de Villiers 149 v WI Johannesburg 2014/15, Gayle 215 v Zim Canberra 2014/15, Malhotra (USA) 173* v PNG Al Amerat 2021; next is Watson 15. Guinness (copy retrieved 7 Dec 2026) confirms Morgan 17, 148 off 71 balls, 18 Jun 2019, and the previous record of 16 by Rohit/AB/Gayle. NewsX (Aug 2025) gives AB 149 off 44 balls and Malhotra 173* off 124. Rendered as CRICKET RECORD #29: re-render the number if another card goes out first.",
+      "notes": "8 Dec: ACS ODI 'Most sixes in an individual innings' table: Morgan 17 (148, v Afg, Manchester 2019); 16: Rohit 209 v Aus Bangalore 2013/14, de Villiers 149 v WI Johannesburg 2014/15, Gayle 215 v Zim Canberra 2014/15, Malhotra (USA) 173* v PNG Al Amerat 2021; next is Watson 15. Guinness (copy retrieved 7 Dec 2026) confirms Morgan 17, 148 off 71 balls, 18 Jun 2019, and the previous record of 16 by Rohit/AB/Gayle. NewsX (Aug 2025) gives AB 149 off 44 balls and Malhotra 173* off 124. Rendered as CRICKET RECORD #29: re-render the number if another card goes out first. 9 Dec: posted as #29 as planned; scheduled via Metricool Wed 21:30 IST.",
       "sources": [
         "https://stats.acscricket.com/Records/ODI/Overall/Batting/Most_Innings_Sixes.html",
         "https://guinnessworldrecords.com/world-records/most-sixes-in-a-cricket-one-day-international-innings-by-an-individual",
         "https://www.newsx.com/photos/top-5-record-breaking-odi-sixes-in-an-innings-eoin-morgan-rohit-sharma-ab-de-villiers-chris-gayle-jaskaran-malhotra-40910"
+      ],
+      "title": "17 sixes in ONE ODI innings 🤯 Eoin Morgan holds the record, not Rohit, AB de Villiers or Gayle",
+      "scheduled_for": "2026-12-09T21:30:00+05:30",
+      "metricool_id": 460258992
+    },
+    {
+      "id": "card-most-sixes-test-innings-akram-jaiswal-12",
+      "kind": "card",
+      "created": "2026-12-09",
+      "priority": 80,
+      "expires": null,
+      "status": "ready",
+      "file": "shorts/ready/card-most-sixes-test-innings-akram-jaiswal-12.mp4",
+      "facts_file": "shorts/ready/card-most-sixes-test-innings-akram-jaiswal-12.json",
+      "suggested_title": "12 sixes in ONE Test innings 🤯 A fast bowler holds the record: Wasim Akram, now shared with Jaiswal",
+      "verified": true,
+      "wow": "The Test record for sixes in an innings belongs to a fast bowler, Wasim Akram (12 in 257*), and only Yashasvi Jaiswal has matched it; McCullum, Hayden and Stokes stopped at 11.",
+      "notes": "9 Dec: Guinness World Records: Wasim Akram 12 sixes, 257*, Pakistan v Zimbabwe, Sheikhupura, Oct 1996 (record). ESPNcricinfo (Sampath Bandarupalli, 18 Feb 2024): Jaiswal 12 sixes in unbeaten 214 v England, Rajkot, 'equalling Wasim Akram's record for the most sixes in a Test innings'. Sportskeeda + Zee News lists: 11 sixes by McCullum 202 v Pak Sharjah 2014 (and 195 v SL 2014), Astle 222 v Eng 2002, Hayden 380 v Zim Perth (ESPNcricinfo team table: WACA, 9 Oct 2003, 735/6d), Stokes 258 v SA Cape Town 2016 (ESPNcricinfo: 2 Jan 2016), Mendis 245 v Ire Galle 2023. ESPNcricinfo season tables 2024-25 (max 6) and 2025-26 (max 7) show no innings beating 12 since. ACS page blocked. Rendered as CRICKET RECORD #30: re-render the number if another card goes out first.",
+      "sources": [
+        "https://www.guinnessworldrecords.com/world-records/most-sixes-by-a-player-in-a-test-match-innings-(male)",
+        "https://www.espn.co.uk/cricket/story/_/id/39551333/jaiswal-india-break-six-hitting-records",
+        "https://sportskeeda.com/cricket/yashasvi-jaiswal-equals-wasim-akram-list-players-10-sixes-test-innings",
+        "https://zeenews.india.com/photos/sports/india-vs-england-yashasvi-jaiswal-tops-the-list-of-most-sixes-in-an-test-innings-by-a-batter-check-full-list-here-wasim-akram-brendon-mccullum-ben-stokes-2722767",
+        "https://www.espncricinfo.com/records/most-sixes-in-an-innings-283021",
+        "https://www.espncricinfo.com/records/season/batting-most-sixes-innings/2025-26-2025to26/test-matches-1"
       ]
     }
   ]

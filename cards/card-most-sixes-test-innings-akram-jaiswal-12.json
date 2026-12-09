@@ -1,0 +1,15 @@
+{
+ "title": "Most sixes in one men's Test innings",
+ "hook": "A FAST BOWLER SET IT: WASIM AKRAM 12",
+ "unit": "SIXES",
+ "format": "Test",
+ "as_of": "2026-12-09",
+ "rows": [
+  {"rank": 1, "player": "Wasim Akram", "team": "PAK", "value": "12", "detail": "257* · v ZIMBABWE · SHEIKHUPURA 1996", "highlight": true},
+  {"rank": 1, "player": "Yashasvi Jaiswal", "team": "IND", "value": "12", "detail": "214* · v ENGLAND · RAJKOT 2024"},
+  {"rank": 3, "player": "Brendon McCullum", "team": "NZ", "value": "11", "detail": "202 · v PAKISTAN · SHARJAH 2014"},
+  {"rank": 3, "player": "Matthew Hayden", "team": "AUS", "value": "11", "detail": "380 · v ZIMBABWE · PERTH 2003"},
+  {"rank": 3, "player": "Ben Stokes", "team": "ENG", "value": "11", "detail": "258 · v SOUTH AFRICA · CAPE TOWN 2016"}
+ ],
+ "footnote": "Source: Guinness World Records; ESPNcricinfo, 18 Feb 2024. Also 11: Astle, Mendis"
+}

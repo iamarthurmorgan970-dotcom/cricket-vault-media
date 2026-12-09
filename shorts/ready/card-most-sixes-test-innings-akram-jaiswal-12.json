@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "on_screen_title": "MOST SIXES IN ONE MEN'S TEST INNINGS",
+  "hook": "A FAST BOWLER SET IT: WASIM AKRAM 12",
+  "by": null,
+  "metric": null,
+  "milestone": null,
+  "format": "Test",
+  "data_through": "2026-12-09",
+  "highlight": "Wasim Akram",
+  "footnote": "Source: Guinness World Records; ESPNcricinfo, 18 Feb 2024. Also 11: Astle, Mendis",
+  "verified_spec": true,
+  "rows": [
+    {
+      "rank": 1,
+      "player": "Wasim Akram",
+      "display": "Wasim Akram",
+      "team": "PAK",
+      "value": "12",
+      "detail": "257* · v ZIMBABWE · SHEIKHUPURA 1996",
+      "in_progress": false
+    },
+    {
+      "rank": 1,
+      "player": "Yashasvi Jaiswal",
+      "display": "Yashasvi Jaiswal",
+      "team": "IND",
+      "value": "12",
+      "detail": "214* · v ENGLAND · RAJKOT 2024",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "Brendon McCullum",
+      "display": "Brendon McCullum",
+      "team": "NZ",
+      "value": "11",
+      "detail": "202 · v PAKISTAN · SHARJAH 2014",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "Matthew Hayden",
+      "display": "Matthew Hayden",
+      "team": "AUS",
+      "value": "11",
+      "detail": "380 · v ZIMBABWE · PERTH 2003",
+      "in_progress": false
+    },
+    {
+      "rank": 3,
+      "player": "Ben Stokes",
+      "display": "Ben Stokes",
+      "team": "ENG",
+      "value": "11",
+      "detail": "258 · v SOUTH AFRICA · CAPE TOWN 2016",
+      "in_progress": false
+    }
+  ]
+}
