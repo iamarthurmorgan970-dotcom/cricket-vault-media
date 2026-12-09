@@ -228,7 +228,9 @@
       "metricool_id": null,
       "kind": "card",
       "youtube_id": null,
-      "via": "manual"
+      "via": "manual",
+      "status": "not_uploaded",
+      "note": "Handed over for manual upload but never posted (Deepak, 9 Dec). Kept so the Cricket Record #N count stays right; the video is back in manifest as ready."
     },
     {
       "date": "2026-11-28",
@@ -239,7 +241,9 @@
       "metricool_id": null,
       "kind": "card",
       "youtube_id": null,
-      "via": "manual"
+      "via": "manual",
+      "status": "not_uploaded",
+      "note": "Handed over for manual upload but never posted (Deepak, 9 Dec). Kept so the Cricket Record #N count stays right; the video is back in manifest as ready."
     },
     {
       "date": "2026-11-29",
@@ -250,7 +254,9 @@
       "metricool_id": null,
       "kind": "card",
       "youtube_id": null,
-      "via": "manual"
+      "via": "manual",
+      "status": "not_uploaded",
+      "note": "Handed over for manual upload but never posted (Deepak, 9 Dec). Kept so the Cricket Record #N count stays right; the video is back in manifest as ready."
     },
     {
       "date": "2026-11-30",
@@ -261,7 +267,9 @@
       "metricool_id": null,
       "kind": "card",
       "youtube_id": null,
-      "via": "manual"
+      "via": "manual",
+      "status": "not_uploaded",
+      "note": "Handed over for manual upload but never posted (Deepak, 9 Dec). Kept so the Cricket Record #N count stays right; the video is back in manifest as ready."
     },
     {
       "date": "2026-12-01",
