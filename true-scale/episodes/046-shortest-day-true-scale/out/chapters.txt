@@ -1,0 +1,16 @@
+0:00 s01_hook
+0:36 s02_moment
+1:13 s03_tilt
+1:50 s04_distance
+2:13 s05_latitude
+2:36 s06_europe
+3:02 s07_polar
+3:40 s08_south
+4:06 s09_india
+4:26 s10_india_bars
+4:56 s11_one_clock
+5:28 s12_earliest
+5:55 s13_why
+6:49 s14_summer
+7:13 s15_turn
+7:35 s16_outro

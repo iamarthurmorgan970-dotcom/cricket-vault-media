@@ -1,0 +1,63 @@
+TRUE SCALE 046: The Shortest Day of the Year at True Scale   (length 8:06)
+
+TITLE OPTIONS (best first)
+1. The Shortest Day of the Year Isn't the Same Anywhere
+2. 0 Hours vs 15 Hours: The Shortest Day at True Scale
+3. Why Your Earliest Sunset Isn't on the Shortest Day
+
+THUMBNAIL: out/thumbnail.png ("0 HOURS / SAME DAY / 15 HOURS": Utqiagvik vs Hobart on a world map shaded for night at the solstice moment)
+
+DESCRIPTION
+In the northernmost town in the United States, the sun set on 18 November and won't rise again until 23 January. On the same shortest day, Delhi gets about 10 hours of daylight and Hobart more than 15.
+
+We put the December solstice at true scale: the exact moment it arrives (21 Dec 2026, 20:50 GMT, which is 2:20 AM IST on 22 Dec), why the tilt and not the distance makes winter (Earth is closest to the Sun on 3 January), how daylight shrinks from the equator to the Arctic (London, Oslo, Helsinki, Reykjavik), the polar night in Utqiagvik, the long summer day in Sydney, Hobart and the South Pole, and India from Leh to Kanyakumari: almost two hours' difference in daylight, and sunsets 1 h 45 m apart on one clock. Then the strange part: why Delhi's earliest sunset came around 3 December and its latest sunrise comes around 11 January.
+
+What time does the sun set where you live on 21 December? Tell me your city in the comments and let's see who has the earliest sunset.
+
+Subscribe to True Scale for more of the world at its real size.
+
+CHAPTERS
+0:00 Same day, 0 hours vs 15 hours
+0:36 The exact moment of the solstice
+1:13 Why it happens: Earth's tilt
+1:50 Myth: winter = further from the Sun
+2:13 Daylight depends on latitude
+2:36 Europe's shortest days
+3:02 Polar night in Utqiagvik
+3:40 The south's longest day
+4:06 India: one clock, 26 degrees of latitude
+4:26 Leh vs Kanyakumari: daylight compared
+4:56 Dibrugarh vs Mumbai: sunsets on one clock
+5:28 The earliest sunset isn't on the shortest day
+5:55 Why: a solar day isn't 24 hours
+6:49 June vs December
+7:13 The turning point (Yule and jul)
+7:35 Your turn
+
+SOURCES
+- Royal Museums Greenwich, "When is the winter solstice?" (21 Dec 2026, 8.50pm GMT; London 7 h 49 min 42 s, 8 h 49 min shorter than the summer solstice; tilt 23.4 degrees): https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day
+- EarthSky, "Everything you need to know: December solstice" (20:50 UTC on 21 Dec 2026; North Pole dark, South Pole 24 h of sun; perihelion 3 Jan 17 UTC; tilt not distance): https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/
+- Wikipedia, "December solstice" (Sun over the Tropic of Capricorn; date varies by a day; Oslo 5 h 54 m, Helsinki 5 h 49 m, Reykjavik 4 h 8 m, Murmansk 0 min): https://en.wikipedia.org/wiki/December_solstice
+- AccuWeather, "Five world capitals with the darkest winter days" (Reykjavik sunrise 11:22 a.m. on 21 Dec): https://www.accuweather.com/en/weather-news/five-world-capitals-with-the-darkest-winter-days-longest-winter-nights/394218
+- Fox Weather, "Alaska town prepares to plunge into 65 days of darkness" (17 Nov 2026; last sunrise 18 Nov, next 23 Jan 2027; about 4,400 residents; civil twilight): https://www.foxweather.com/lifestyle/alaska-town-prepares-65-days-darkness-final-sunset
+- WorldAtlas, "The American town where the sun will not rise again until January" (30 Nov 2026; about 65 days; dim blue light; midnight sun more than 80 days): https://www.worldatlas.com/towns/the-american-town-where-the-sun-will-not-rise-again-until-january.html
+- Greek City Times, "Winter Solstice 2026" (Sydney about 14 h 25 m, Hobart about 15 h 20 m): https://greekcitytimes.com/2026/12/04/winter-solstice-2026-greece-australia/
+- Business Today, "Shortest day of 2026" (30 Nov 2026; Leh, Srinagar, Delhi, Kolkata, Mumbai, Chennai, Kanyakumari day lengths; Dibrugarh and Mumbai sunrise/sunset; Delhi earliest sunset ~3 Dec, latest sunrise ~11 Jan; Delhi 21 June): https://www.businesstoday.in/latest/trends/photo/shortest-day-of-2026-sun-sets-at-420-pm-in-dibrugarh-and-605-pm-in-mumbai-on-dec-21-570315-2026-11-30
+- Tutiempo, "Hours of sunlight in Delhi, 2026" (21 Dec 10:20; 21 Jun 13:58): https://en.tutiempo.net/daylight-hours/delhi.html
+- timeanddate.com, "Why isn't the earliest sunset on the winter solstice?" and "Equation of time" (solar day up to 29 s longer than 24 h; earliest sunset in November nearer the equator; New York 2024: earliest sunset 7 Dec, latest sunrise 3-4 Jan): https://www.timeanddate.com/astronomy/earliest-sunset.html and https://timeanddate.com/astronomy/equation-of-time.html
+- Fox Weather, "Why your sunset chart looks wrong" (perihelion and orbital speed): https://www.foxweather.com/learn/why-your-sunset-chart-looks-wrong-even-though-it-isnt
+- Fjord Tours, "Winter solstice in Norway" (Yule; jul): https://www.fjordtours.com/inspiration/facts/winter-solstice-norway/
+- Maps: Natural Earth (India shown with its official boundary). Night shading and the Delhi sunrise/sunset/solar-noon curves are calculated with the standard NOAA solar formulas for the solstice moment and checked against the published figures above. London's June figure (16 h 38 m) and the Delhi difference (3 h 39 m) are derived from the sourced numbers.
+
+TAGS / KEYWORDS
+shortest day of the year, winter solstice 2026, december solstice, winter solstice explained, why is december 21 the shortest day, earliest sunset, latest sunrise, equation of time, polar night, utqiagvik polar night, day length by latitude, shortest day in india, sunset time india, leh vs kanyakumari, earth axial tilt, perihelion january, geography facts, true scale, world map explained, daylight hours
+
+HASHTAGS
+#WinterSolstice #ShortestDay #Geography #TrueScale #India
+
+SUGGESTED PUBLISH TIME
+Friday 11 Dec or Saturday 12 Dec 2026, 6:00-7:00 PM IST, so it has 9-10 days to collect search and suggested traffic before the 21-22 Dec peak. Order if all three are waiting: 033 Northeast (Hornbill hook ends 10 Dec) first, then this, then 045 time zones (peak 30-31 Dec). Add 045 as an end screen (it covers the second-time-zone debate). (No audience-time data yet.)
+
+CATEGORY: Education
+MADE FOR KIDS: No
+Altered or synthetic content: narration is AI voice; all visuals are maps/charts/diagrams (no realistic people or events).

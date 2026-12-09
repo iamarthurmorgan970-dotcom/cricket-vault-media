@@ -1,0 +1,82 @@
+[
+{
+"id": "s01_hook",
+"text": "In the northernmost town in the United States, the sun went down on the eighteenth of November, and it will not rise again until the twenty third of January. That town is Utqiagvik, in Alaska. On the shortest day of the year, while it sits in the dark, Delhi gets about ten hours of daylight, and Hobart, in Australia, more than fifteen. And here is the strangest part. If you live in Delhi, the earliest sunset of the year has already happened. Today, we put the shortest day of the year at true scale.",
+"hold": 0.8
+},
+{
+"id": "s02_moment",
+"text": "This year, the solstice arrives on Monday, the twenty first of December, at eight fifty in the evening, Greenwich time. In India, that is two twenty in the morning on the twenty second. At that instant, the sun stands directly over the Tropic of Capricorn, as far south as it ever gets. The date can shift by a day either way, so in some years the solstice lands on the twenty second. A solstice is not really a day. It is a single moment, and it happens at the same instant everywhere on Earth.",
+"hold": 0.6
+},
+{
+"id": "s03_tilt",
+"text": "Why does it happen at all? Because the Earth is tilted. Its axis leans about twenty three point four degrees, and it keeps pointing the same way as we travel around the sun. In December, the northern half leans away. Sunlight reaches it at a low angle, and every place up there spends less of each turn in daylight. Meanwhile, the southern half leans toward the sun, so it gets long days and summer. This is the whole planet at the moment of the solstice: day on one side, night on the other.",
+"hold": 0.8
+},
+{
+"id": "s04_distance",
+"text": "Here is a myth almost everyone learns: that winter comes when we are further from the sun. It is the opposite. Earth reaches its closest point to the sun on the third of January. So northern winter happens while we are about as close to the sun as we ever get. It is the tilt, not the distance, that makes the seasons.",
+"hold": 0.6
+},
+{
+"id": "s05_latitude",
+"text": "So on the shortest day, your daylight depends on one thing above all: how far you are from the equator. Near the equator, the day stays close to twelve hours all year round. The further north you go, the more the night takes over. And once you cross the Arctic Circle, the sun may not rise at all.",
+"hold": 0.8
+},
+{
+"id": "s06_europe",
+"text": "Look at Europe. London gets seven hours and forty nine minutes of daylight on the shortest day. That is almost nine hours less than at the summer solstice. Oslo gets under six hours. Helsinki, five hours and forty nine minutes. And Reykjavik, in Iceland, about four hours, with the sun not rising until after eleven in the morning.",
+"hold": 0.6
+},
+{
+"id": "s07_polar",
+"text": "Now cross the Arctic Circle. In Utqiagvik, home to about four thousand four hundred people, the sun last rose on the eighteenth of November. It hung low in the southern sky for about an hour, then disappeared for roughly sixty five days. It is not pitch black all day: around midday there are a few hours of dim blue twilight. In summer, the same town gets the opposite: more than eighty days when the sun never sets. And in Murmansk, in Russia, the shortest day brings no sunrise at all.",
+"hold": 0.6
+},
+{
+"id": "s08_south",
+"text": "Now flip the globe. For the southern half of the planet, this is the longest day of the year. Sydney gets about fourteen hours and twenty five minutes of daylight. Hobart, in Tasmania, about fifteen hours and twenty minutes. And at the South Pole, the sun does not set at all. It circles the sky for twenty four hours. Down there, Christmas is a summer holiday.",
+"hold": 0.6
+},
+{
+"id": "s09_india",
+"text": "Now, India. One country, one clock, but it stretches from Kanyakumari, about eight degrees north of the equator, to Leh in Ladakh, more than thirty four degrees north. On the shortest day, that difference in latitude becomes a difference in daylight.",
+"hold": 1.0
+},
+{
+"id": "s10_india_bars",
+"text": "Leh gets about nine hours and fifty two minutes of daylight. Srinagar, nine hours fifty three. Delhi, ten hours and nineteen minutes. Kolkata, ten forty five. Mumbai, ten fifty nine. Chennai, eleven twenty one. And Kanyakumari, eleven hours and thirty nine minutes. That is about an hour and forty seven minutes more daylight at the southern tip than in Ladakh, on the very same day.",
+"hold": 1.0
+},
+{
+"id": "s11_one_clock",
+"text": "And because all of India runs on one clock, east and west matter too. In Dibrugarh, in Assam, the sun rises at about five fifty six in the morning and sets around four twenty in the afternoon. In Mumbai, it rises at seven oh seven and sets around six oh five. Same date, same clock, sunsets about an hour and forty five minutes apart. It is one of the reasons some people want India to have a second time zone.",
+"hold": 0.6
+},
+{
+"id": "s12_earliest",
+"text": "Now the strange part. You would expect the earliest sunset of the year to come on the shortest day. It does not. In Delhi, the earliest sunset, at about five twenty four in the evening, comes around the third of December. And the latest sunrise, at about seven fifteen in the morning, does not arrive until around the eleventh of January. The shortest day sits in between the two.",
+"hold": 0.8
+},
+{
+"id": "s13_why",
+"text": "The reason is that a solar day, from one noon to the next, is not exactly twenty four hours. Around the December solstice, it runs longer, by up to twenty nine seconds. That is partly the tilt, and partly because Earth moves fastest along its orbit in early January, when it is closest to the sun. So solar noon creeps a little later every day, and it drags sunset and sunrise later with it. Sunsets start getting later before the solstice, and sunrises keep getting later after it. The closer you are to the equator, the earlier the earliest sunset. In many places nearer the tropics, it comes in November. In New York, for example, the earliest sunset of twenty twenty four came on the seventh of December, and the latest sunrise on the third and fourth of January.",
+"hold": 0.8
+},
+{
+"id": "s14_summer",
+"text": "Put the two solstices side by side. Delhi swings from about thirteen hours and fifty eight minutes of daylight in June to ten hours and nineteen minutes in December. That is a difference of more than three and a half hours. London swings by almost nine hours. Near the equator, the change is tiny.",
+"hold": 0.8
+},
+{
+"id": "s15_turn",
+"text": "And from the solstice on, the north turns the corner. Each day grows a little longer, slowly at first, while in the south each day gets a little shorter. People have marked this turning point for a very long time. In Norway, the old midwinter feast of Yule still gives Christmas its name: jul.",
+"hold": 0.8
+},
+{
+"id": "s16_outro",
+"text": "So the shortest day is not one length at all. It is no sunrise in Utqiagvik, under ten hours in Leh, more than fifteen in Hobart, and a full twenty four hours at the South Pole. Your turn: what time does the sun set where you live on the twenty first of December? Tell me your city in the comments, and let's see who has the earliest sunset. And subscribe to True Scale for more of the world at its real size.",
+"hold": 1.0
+}
+]

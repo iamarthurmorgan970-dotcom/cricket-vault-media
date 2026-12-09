@@ -459,6 +459,18 @@
    "made_on": "2026-12-07",
    "length": "8:46",
    "note": "Added 7 Dec: world slot after 023; New Year search season (peak 30-31 Dec); India section ends on the second-time-zone debate."
+  },
+  {
+   "n": 46,
+   "slug": "046-shortest-day-true-scale",
+   "series": "True Scale (world)",
+   "title": "The Shortest Day of the Year at True Scale",
+   "angle": "December solstice (21 Dec 2026, 20:50 UTC): tilt not distance (perihelion 3 Jan), day length by latitude (Reykjavik/Helsinki/Oslo/London; Utqiagvik polar night 18 Nov-23 Jan; Sydney/Hobart/South Pole), India Leh 9h52 vs Kanyakumari 11h39, Dibrugarh vs Mumbai sunsets on one clock, earliest sunset/latest sunrise and the equation of time.",
+   "visual_ideas": "Night shading at the solstice moment, latitude lines, tilt diagram, daylight bars, Delhi sunrise/sunset curves.",
+   "status": "made",
+   "made_on": "2026-12-09",
+   "length": "8:06",
+   "note": "Added 9 Dec: world slot after 033; search peak 21 Dec; Utqiagvik polar-night hook; pairs with 045 (time zones) as an end-screen link."
   }
  ]
 }

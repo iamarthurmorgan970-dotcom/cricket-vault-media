@@ -64,12 +64,18 @@ weaker is an "early signal". Keep it under ~50 lines.
   series that can yield a rule on its own once Studio numbers arrive. Compare its median CTR and views/day with the rest.
 - Festival-week news hook for an India region video (033: Hornbill Festival 1-10 Dec, made on day 8, payoff scene at the
   end) and a "bigger than the UK" overlay thumbnail (UK at true size over the region). Compare CTR with 017/037.
+- Calendar-event science-geography video made 12 days before the event (046 December solstice, 21 Dec): a hard news
+  first line (Utqiagvik's polar night, 18 Nov-23 Jan), a curiosity promise in the first 25 s (Delhi's earliest sunset
+  has already passed) and an India day-length section. Thumbnail "0 HOURS / SAME DAY / 15 HOURS" on a night-shaded map.
+  Compare its views/day in 14-22 Dec and Search share with 045 (also calendar-driven, peak 30-31 Dec).
+- "Answer with your city" comment prompt (046: sunset time where you live on 21 Dec) vs pick-one and debate prompts.
 - Rock Wonders now has three videos (018 number hook, 028 geology "why", 038 oldest art); no more until numbers
   show whether it beats the median. Earlier note: Rock Wonders had two different formats (018 number hook, 028 geology "why"); India vs World has one
   (013). Give a series more slots only when its videos beat the channel's median CTR and views/day.
 
 ## History
 
+- 9 Dec 2026: still no Studio data (21st run); chose new item 046 The shortest day of the year at true scale for a world slot after 033, the 21 Dec solstice search peak, Utqiagvik's polar night as the hook and an India day-length section (Leh vs Kanyakumari, Dibrugarh vs Mumbai).
 - 8 Dec 2026: still no Studio data (20th run); chose 033 The Northeast at True Scale for an India slot after 045, the Hornbill Festival (1-10 Dec) hook and a clean bigger-than-the-UK contrast; India vs World reaches three videos.
 - 7 Dec 2026: still no Studio data (19th run); chose new item 045 Why the world's time zones make no sense for a world slot after 023, New Year search season (peak 30-31 Dec) and a strong India section (one clock across 29 degrees; second-time-zone debate).
 - 4 Dec 2026: still no Studio data (18th run); chose 023 Uttar Pradesh vs the World for an India slot after 032, the live hook of UP's census count (1 Dec 2026-4 Jan 2027, earlier than the rest of India) and 013's population tease; second India vs World test.
