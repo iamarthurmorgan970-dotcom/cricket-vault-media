@@ -1,9 +1,9 @@
-started: 2026-12-08 12:09:11 UTC
-total 324
-drwxr-xr-x  2 runner runner   4096 Dec  8 12:09 .
-drwxrwxrwt 13 root   root     4096 Dec  8 12:09 ..
--rw-r--r--  1 runner runner 320847 Dec  8 12:09 recent.zip
-Today 2026-12-08; recent data: recent.zip
-Worm candidates since 2026-12-03: 0
-Ready to schedule: 2 ['card-fastest-odi-double-hundreds', 'card-most-sixes-odi-innings-morgan-17']
-finished: 2026-12-08 12:09:23 UTC; render step outcome: success
+started: 2026-12-09 13:18:20 UTC
+total 276
+drwxr-xr-x  2 runner runner   4096 Dec  9 13:18 .
+drwxrwxrwt 13 root   root     4096 Dec  9 13:18 ..
+-rw-r--r--  1 runner runner 273046 Dec  9 13:18 recent.zip
+Today 2026-12-09; recent data: recent.zip
+Worm candidates since 2026-12-04: 0
+Ready to schedule: 6 ['card-fastest-odi-double-hundreds', 'card-fastest-odi-hundreds-abd-31', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12']
+finished: 2026-12-09 13:18:35 UTC; render step outcome: success
