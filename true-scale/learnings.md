@@ -69,12 +69,16 @@ weaker is an "early signal". Keep it under ~50 lines.
   has already passed) and an India day-length section. Thumbnail "0 HOURS / SAME DAY / 15 HOURS" on a night-shaded map.
   Compare its views/day in 14-22 Dec and Search share with 045 (also calendar-driven, peak 30-31 Dec).
 - "Answer with your city" comment prompt (046: sunset time where you live on 21 Dec) vs pick-one and debate prompts.
+- Rain-contrast + true-size India place video (031 Spiti: ~50 mm vs Mawsynram ~11,872 mm; Spiti bigger than Sikkim) timed to
+  the winter/New Year trip-planning peak, with an honest "how to get there in winter" section; thumbnail without the place
+  name ("A DESERT IN THE HIMALAYAS / 50 mm RAIN A YEAR"). Compare CTR with place-name-first thumbnails (006, 016, 036).
 - Rock Wonders now has three videos (018 number hook, 028 geology "why", 038 oldest art); no more until numbers
   show whether it beats the median. Earlier note: Rock Wonders had two different formats (018 number hook, 028 geology "why"); India vs World has one
   (013). Give a series more slots only when its videos beat the channel's median CTR and views/day.
 
 ## History
 
+- 10 Dec 2026: still no Studio data (22nd run); chose 031 Spiti: The Cold Desert in the Himalayas for an India slot after 046, winter/New Year Spiti trip-planning demand, the 50 mm vs 11,872 mm rain hook and the bigger-than-Sikkim true-size beat.
 - 9 Dec 2026: still no Studio data (21st run); chose new item 046 The shortest day of the year at true scale for a world slot after 033, the 21 Dec solstice search peak, Utqiagvik's polar night as the hook and an India day-length section (Leh vs Kanyakumari, Dibrugarh vs Mumbai).
 - 8 Dec 2026: still no Studio data (20th run); chose 033 The Northeast at True Scale for an India slot after 045, the Hornbill Festival (1-10 Dec) hook and a clean bigger-than-the-UK contrast; India vs World reaches three videos.
 - 7 Dec 2026: still no Studio data (19th run); chose new item 045 Why the world's time zones make no sense for a world slot after 023, New Year search season (peak 30-31 Dec) and a strong India section (one clock across 29 degrees; second-time-zone debate).
