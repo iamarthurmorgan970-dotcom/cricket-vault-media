@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-02",
+  "built": "2026-12-10",
   "players": {
     "A Alexander": {
       "team": "Indonesia",
@@ -254,9 +254,9 @@
     "A Kalasi": {
       "team": "Thailand",
       "formats": {
-        "T20I": 11
+        "T20I": 13
       },
-      "last": "2025-05-07"
+      "last": "2026-12-07"
     },
     "A Kaul": {
       "team": "Singapore",
@@ -491,11 +491,11 @@
     "A Nortje": {
       "team": "South Africa",
       "formats": {
-        "ODI": 22,
+        "ODI": 23,
         "Test": 22,
         "T20I": 46
       },
-      "last": "2026-11-23"
+      "last": "2026-12-04"
     },
     "A Osei": {
       "team": "Ghana",
@@ -1017,9 +1017,9 @@
       "team": "United Arab Emirates",
       "formats": {
         "T20I": 4,
-        "ODI": 15
+        "ODI": 17
       },
-      "last": "2026-11-04"
+      "last": "2026-12-07"
     },
     "AD Poynter": {
       "team": "Ireland",
@@ -1205,9 +1205,10 @@
       "team": "Italy",
       "formats": {
         "T20I": 21,
-        "ODM": 17
+        "ODM": 17,
+        "ODI": 2
       },
-      "last": "2026-08-18"
+      "last": "2026-12-06"
     },
     "AJ Parmar": {
       "team": "Norway",
@@ -1536,9 +1537,9 @@
     "AP Yadav": {
       "team": "Thailand",
       "formats": {
-        "T20I": 50
+        "T20I": 52
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "AR Adams": {
       "team": "New Zealand",
@@ -1653,9 +1654,10 @@
       "team": "Uganda",
       "formats": {
         "T20I": 63,
-        "ODM": 13
+        "ODM": 13,
+        "ODI": 2
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "AR White": {
       "team": "Ireland",
@@ -1784,9 +1786,9 @@
     "AV Lazarus": {
       "team": "Thailand",
       "formats": {
-        "T20I": 46
+        "T20I": 48
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "AW Hawkins-Kay": {
       "team": "Jersey",
@@ -1876,18 +1878,18 @@
       "team": "Nepal",
       "formats": {
         "T20I": 75,
-        "ODI": 77,
+        "ODI": 79,
         "ODM": 1
       },
-      "last": "2026-10-19"
+      "last": "2026-12-06"
     },
     "Aayan Afzal Khan": {
       "team": "United Arab Emirates",
       "formats": {
         "T20I": 31,
-        "ODI": 48
+        "ODI": 50
       },
-      "last": "2026-11-04"
+      "last": "2026-12-07"
     },
     "Abbas Afridi": {
       "team": "Pakistan",
@@ -1910,6 +1912,13 @@
         "T20I": 22
       },
       "last": "2025-06-14"
+    },
+    "Abdul Majid": {
+      "team": "Bahrain",
+      "formats": {
+        "T20I": 10
+      },
+      "last": "2026-12-07"
     },
     "Abdul Majid Abbasi": {
       "team": "Bahrain",
@@ -2157,9 +2166,9 @@
       "team": "United Arab Emirates",
       "formats": {
         "T20I": 5,
-        "ODI": 14
+        "ODI": 16
       },
-      "last": "2026-11-04"
+      "last": "2026-12-07"
     },
     "Adil Bhatti": {
       "team": "United States of America",
@@ -2347,10 +2356,10 @@
     "Ahmer Bin Nisar": {
       "team": "Bahrain",
       "formats": {
-        "T20I": 99,
+        "T20I": 101,
         "ODM": 13
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "Ahsan Abbasi": {
       "team": "Hong Kong",
@@ -2439,9 +2448,9 @@
       "team": "Canada",
       "formats": {
         "T20I": 14,
-        "ODI": 12
+        "ODI": 13
       },
-      "last": "2026-10-17"
+      "last": "2026-12-05"
     },
     "Akif Raja": {
       "team": "United Arab Emirates",
@@ -2487,9 +2496,10 @@
       "team": "Italy",
       "formats": {
         "T20I": 10,
-        "ODM": 9
+        "ODM": 9,
+        "ODI": 2
       },
-      "last": "2026-08-18"
+      "last": "2026-12-06"
     },
     "Ali Hussain": {
       "team": "Romania",
@@ -2519,17 +2529,17 @@
       "team": "Canada",
       "formats": {
         "T20I": 6,
-        "ODI": 6
+        "ODI": 8
       },
-      "last": "2026-06-12"
+      "last": "2026-12-07"
     },
     "Ali Naseer": {
       "team": "United Arab Emirates",
       "formats": {
-        "ODI": 20,
+        "ODI": 22,
         "T20I": 34
       },
-      "last": "2026-10-09"
+      "last": "2026-12-07"
     },
     "Ali Nawaz": {
       "team": "Hungary",
@@ -2579,9 +2589,10 @@
       "formats": {
         "ODM": 23,
         "IT20": 6,
-        "T20I": 14
+        "T20I": 14,
+        "ODI": 1
       },
-      "last": "2026-10-30"
+      "last": "2026-12-05"
     },
     "Alok Kapali": {
       "team": "Bangladesh",
@@ -2634,9 +2645,9 @@
       "team": "Maldives",
       "formats": {
         "IT20": 5,
-        "T20I": 23
+        "T20I": 26
       },
-      "last": "2026-10-11"
+      "last": "2026-12-08"
     },
     "Ameer Saiyed": {
       "team": "Botswana",
@@ -2916,6 +2927,13 @@
       },
       "last": "2025-07-23"
     },
+    "Arjun Kumal": {
+      "team": "Nepal",
+      "formats": {
+        "ODI": 10
+      },
+      "last": "2026-12-06"
+    },
     "Arjun Vinod": {
       "team": "Switzerland",
       "formats": {
@@ -3028,18 +3046,18 @@
     "Asif Ali": {
       "team": "Pakistan",
       "formats": {
-        "T20I": 117,
+        "T20I": 119,
         "ODI": 20,
         "ODM": 10
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "Asif Javed": {
       "team": "Bahrain",
       "formats": {
-        "T20I": 11
+        "T20I": 13
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "Asif Khan": {
       "team": "United Arab Emirates",
@@ -3052,10 +3070,10 @@
     "Asif Shaikh": {
       "team": "Bahrain",
       "formats": {
-        "T20I": 20,
+        "T20I": 22,
         "ODM": 6
       },
-      "last": "2026-10-11"
+      "last": "2026-12-07"
     },
     "Aslam Khan": {
       "team": "Malaysia",
@@ -3467,10 +3485,10 @@
       "formats": {
         "IT20": 4,
         "T20I": 42,
-        "ODI": 4,
+        "ODI": 6,
         "ODM": 5
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "B White": {
       "team": "Ireland",
@@ -3587,10 +3605,10 @@
     "BC Fortuin": {
       "team": "South Africa",
       "formats": {
-        "ODI": 19,
+        "ODI": 21,
         "T20I": 32
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "BC Lara": {
       "team": "West Indies",
@@ -3828,10 +3846,10 @@
         "MDM": 4,
         "ODM": 31,
         "IT20": 21,
-        "ODI": 76,
+        "ODI": 78,
         "T20I": 83
       },
-      "last": "2026-10-30"
+      "last": "2026-12-06"
     },
     "BM Tickner": {
       "team": "New Zealand",
@@ -4032,18 +4050,18 @@
     "Basil Hameed": {
       "team": "United Arab Emirates",
       "formats": {
-        "ODI": 56,
+        "ODI": 57,
         "T20I": 53
       },
-      "last": "2026-11-22"
+      "last": "2026-12-07"
     },
     "Basir Ahamad": {
       "team": "Nepal",
       "formats": {
-        "ODI": 13,
+        "ODI": 14,
         "T20I": 7
       },
-      "last": "2026-11-22"
+      "last": "2026-12-06"
     },
     "Baz Aybui": {
       "team": "Sweden",
@@ -4057,9 +4075,10 @@
       "formats": {
         "ODM": 9,
         "IT20": 4,
-        "T20I": 35
+        "T20I": 35,
+        "ODI": 2
       },
-      "last": "2025-02-15"
+      "last": "2026-12-06"
     },
     "Bilal Khan": {
       "team": "Oman",
@@ -4088,9 +4107,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 65,
-        "ODM": 10
+        "ODM": 10,
+        "ODI": 2
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "Bilal Zalmai": {
       "team": "Austria",
@@ -4173,19 +4193,20 @@
     "C Bosch": {
       "team": "South Africa",
       "formats": {
-        "ODI": 17,
+        "ODI": 18,
         "Test": 4,
         "T20I": 22
       },
-      "last": "2026-12-01"
+      "last": "2026-12-04"
     },
     "C Brennan": {
       "team": "Jersey",
       "formats": {
         "T20I": 30,
-        "ODM": 13
+        "ODM": 13,
+        "ODI": 2
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "C Campher": {
       "team": "Ireland",
@@ -4217,9 +4238,9 @@
     "C Chatphaisan": {
       "team": "Thailand",
       "formats": {
-        "T20I": 62
+        "T20I": 64
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "C Chete": {
       "team": "Malawi",
@@ -4362,6 +4383,14 @@
         "Test": 1
       },
       "last": "2020-02-02"
+    },
+    "C Musemez": {
+      "team": "Uganda",
+      "formats": {
+        "T20I": 9,
+        "ODI": 2
+      },
+      "last": "2026-12-06"
     },
     "C Nunes": {
       "team": "Portugal",
@@ -4907,9 +4936,10 @@
       "team": "Italy",
       "formats": {
         "ODM": 17,
-        "T20I": 21
+        "T20I": 21,
+        "ODI": 2
       },
-      "last": "2026-08-18"
+      "last": "2026-12-06"
     },
     "CK Coventry": {
       "team": "Zimbabwe",
@@ -5208,9 +5238,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 48,
-        "ODM": 10
+        "ODM": 10,
+        "ODI": 2
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "CV Ranasinghe": {
       "team": "South Korea",
@@ -5242,9 +5273,9 @@
         "ODM": 43,
         "IT20": 10,
         "T20I": 48,
-        "ODI": 4
+        "ODI": 6
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "CZ Harris": {
       "team": "New Zealand",
@@ -5333,10 +5364,10 @@
       "team": "South Africa",
       "formats": {
         "T20I": 34,
-        "ODI": 13,
+        "ODI": 15,
         "Test": 4
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "D Cleaver": {
       "team": "New Zealand",
@@ -5455,9 +5486,9 @@
       "team": "Isle of Man",
       "formats": {
         "T20I": 21,
-        "ODI": 4
+        "ODI": 5
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "D Johnson": {
       "team": "Switzerland",
@@ -5484,10 +5515,10 @@
     "D Khanal": {
       "team": "Nepal",
       "formats": {
-        "ODI": 17,
+        "ODI": 18,
         "T20I": 3
       },
-      "last": "2026-11-22"
+      "last": "2026-12-04"
     },
     "D Klein": {
       "team": "Germany",
@@ -6221,9 +6252,10 @@
       "formats": {
         "IT20": 5,
         "ODM": 26,
-        "T20I": 75
+        "T20I": 75,
+        "ODI": 2
       },
-      "last": "2026-08-12"
+      "last": "2026-12-06"
     },
     "DM Richards": {
       "team": "West Indies",
@@ -7537,9 +7569,10 @@
       "team": "Jersey",
       "formats": {
         "T20I": 4,
-        "ODM": 8
+        "ODM": 8,
+        "ODI": 2
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "G Schachat": {
       "team": "Israel",
@@ -7579,9 +7612,10 @@
       "team": "Italy",
       "formats": {
         "T20I": 24,
-        "ODM": 8
+        "ODM": 8,
+        "ODI": 2
       },
-      "last": "2026-02-19"
+      "last": "2026-12-06"
     },
     "G Thakur": {
       "team": "Malta",
@@ -7851,9 +7885,9 @@
     "GK Ghalley": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 37
+        "T20I": 40
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "GM Hamilton": {
       "team": "Scotland",
@@ -7902,9 +7936,10 @@
       "formats": {
         "ODM": 28,
         "IT20": 4,
-        "T20I": 34
+        "T20I": 34,
+        "ODI": 2
       },
-      "last": "2026-08-18"
+      "last": "2026-12-06"
     },
     "GP Swann": {
       "team": "England",
@@ -8062,10 +8097,10 @@
       "team": "Nepal",
       "formats": {
         "T20I": 57,
-        "ODI": 53,
+        "ODI": 55,
         "ODM": 1
       },
-      "last": "2026-10-19"
+      "last": "2026-12-06"
     },
     "Gurdeep Singh": {
       "team": "Kenya",
@@ -8112,9 +8147,9 @@
         "ODM": 28,
         "IT20": 4,
         "T20I": 41,
-        "ODI": 4
+        "ODI": 6
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "H Davids": {
       "team": "South Africa",
@@ -8285,9 +8320,9 @@
       "formats": {
         "T20I": 50,
         "ODM": 11,
-        "ODI": 35
+        "ODI": 37
       },
-      "last": "2026-10-17"
+      "last": "2026-12-07"
     },
     "H Venkataram": {
       "team": "Singapore",
@@ -8492,9 +8527,10 @@
       "team": "Italy",
       "formats": {
         "T20I": 24,
-        "ODM": 12
+        "ODM": 12,
+        "ODI": 2
       },
-      "last": "2026-08-18"
+      "last": "2026-12-06"
     },
     "HJH Marshall": {
       "team": "New Zealand",
@@ -8752,9 +8788,9 @@
         "ODM": 21,
         "IT20": 11,
         "T20I": 23,
-        "ODI": 9
+        "ODI": 11
       },
-      "last": "2026-10-17"
+      "last": "2026-12-07"
     },
     "Hannan Sarkar": {
       "team": "Bangladesh",
@@ -8812,9 +8848,9 @@
       "team": "United Arab Emirates",
       "formats": {
         "T20I": 5,
-        "ODI": 13
+        "ODI": 15
       },
-      "last": "2026-11-22"
+      "last": "2026-12-07"
     },
     "Harry Johnson": {
       "team": "Guernsey",
@@ -9030,9 +9066,9 @@
       "team": "Nepal",
       "formats": {
         "T20I": 4,
-        "ODI": 13
+        "ODI": 14
       },
-      "last": "2026-10-19"
+      "last": "2026-12-04"
     },
     "I Sharma": {
       "team": "India",
@@ -9322,9 +9358,9 @@
       "team": "Maldives",
       "formats": {
         "IT20": 3,
-        "T20I": 40
+        "T20I": 43
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "Ibrar Ahmad": {
       "team": "Hungary",
@@ -9447,10 +9483,10 @@
       "team": "Bahrain",
       "formats": {
         "IT20": 5,
-        "T20I": 98,
+        "T20I": 100,
         "ODM": 10
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "Imran Arif": {
       "team": "Saudi Arabia",
@@ -9486,9 +9522,9 @@
       "formats": {
         "Test": 10,
         "ODM": 8,
-        "T20I": 64
+        "T20I": 66
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "Imran Nazir": {
       "team": "Pakistan",
@@ -9623,9 +9659,9 @@
     "Ismail Ali": {
       "team": "Maldives",
       "formats": {
-        "T20I": 21
+        "T20I": 23
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "Ismail Kara": {
       "team": "Zambia",
@@ -9693,9 +9729,10 @@
       "team": "Uganda",
       "formats": {
         "T20I": 32,
-        "ODM": 5
+        "ODM": 5,
+        "ODI": 2
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "J Baker": {
       "team": "Cayman Islands",
@@ -9904,6 +9941,14 @@
       },
       "last": "2026-03-28"
     },
+    "J Hermann": {
+      "team": "South Africa",
+      "formats": {
+        "T20I": 6,
+        "ODI": 5
+      },
+      "last": "2026-12-07"
+    },
     "J Hill": {
       "team": "Philippines",
       "formats": {
@@ -10029,17 +10074,19 @@
       "team": "Uganda",
       "formats": {
         "T20I": 49,
-        "ODM": 15
+        "ODM": 15,
+        "ODI": 2
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "J Mosca": {
       "team": "Italy",
       "formats": {
         "T20I": 23,
-        "ODM": 13
+        "ODM": 13,
+        "ODI": 2
       },
-      "last": "2026-08-18"
+      "last": "2026-12-06"
     },
     "J Mubarak": {
       "team": "Sri Lanka",
@@ -10155,9 +10202,9 @@
         "IT20": 4,
         "T20I": 40,
         "ODM": 21,
-        "ODI": 4
+        "ODI": 6
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "J Theron": {
       "team": "United States of America",
@@ -10308,10 +10355,10 @@
       "team": "Jersey",
       "formats": {
         "ODM": 22,
-        "ODI": 4,
+        "ODI": 6,
         "T20I": 10
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "JAH Marshall": {
       "team": "New Zealand",
@@ -10513,9 +10560,9 @@
         "ODM": 38,
         "IT20": 4,
         "T20I": 29,
-        "ODI": 4
+        "ODI": 6
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "JE Root": {
       "team": "England",
@@ -10700,10 +10747,10 @@
         "MDM": 3,
         "ODM": 27,
         "IT20": 14,
-        "ODI": 67,
+        "ODI": 69,
         "T20I": 76
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "JJ Tucker": {
       "team": "Bermuda",
@@ -10919,10 +10966,10 @@
         "ODM": 17,
         "IT20": 7,
         "MDM": 1,
-        "ODI": 65,
+        "ODI": 67,
         "T20I": 86
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "JN Gillespie": {
       "team": "Australia",
@@ -11196,17 +11243,17 @@
       "team": "Namibia",
       "formats": {
         "T20I": 32,
-        "ODI": 29
+        "ODI": 31
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "JT Smuts": {
       "team": "South Africa",
       "formats": {
         "T20I": 20,
-        "ODI": 6
+        "ODI": 8
       },
-      "last": "2026-02-19"
+      "last": "2026-12-06"
     },
     "JV Chand": {
       "team": "Zambia",
@@ -11247,9 +11294,9 @@
         "ODM": 42,
         "IT20": 10,
         "T20I": 49,
-        "ODI": 4
+        "ODI": 6
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "JWA Taylor": {
       "team": "England",
@@ -11297,9 +11344,9 @@
       "formats": {
         "T20I": 44,
         "Test": 8,
-        "ODI": 8
+        "ODI": 9
       },
-      "last": "2026-11-23"
+      "last": "2026-12-07"
     },
     "Jakir Patel": {
       "team": "Zambia",
@@ -11479,9 +11526,9 @@
       "team": "Bahrain",
       "formats": {
         "ODM": 12,
-        "T20I": 82
+        "T20I": 84
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "Junaid Khan": {
       "team": "Pakistan",
@@ -11522,10 +11569,10 @@
       "team": "Nepal",
       "formats": {
         "T20I": 80,
-        "ODI": 72,
+        "ODI": 74,
         "ODM": 1
       },
-      "last": "2026-11-22"
+      "last": "2026-12-06"
     },
     "K Birkenstock": {
       "team": "Namibia",
@@ -11841,9 +11888,10 @@
       "formats": {
         "ODM": 26,
         "IT20": 2,
-        "T20I": 75
+        "T20I": 75,
+        "ODI": 1
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "K Wakita": {
       "team": "Japan",
@@ -11890,10 +11938,10 @@
       "team": "South Africa",
       "formats": {
         "Test": 63,
-        "ODI": 57,
+        "ODI": 59,
         "T20I": 52
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "KA Pollard": {
       "team": "West Indies",
@@ -12478,9 +12526,9 @@
       "formats": {
         "T20I": 43,
         "ODM": 4,
-        "ODI": 33
+        "ODI": 35
       },
-      "last": "2026-10-17"
+      "last": "2026-12-07"
     },
     "Kaleemullah": {
       "team": "Oman",
@@ -12561,10 +12609,10 @@
       "formats": {
         "ODM": 18,
         "T20I": 87,
-        "ODI": 75,
+        "ODI": 77,
         "IT20": 7
       },
-      "last": "2026-10-19"
+      "last": "2026-12-06"
     },
     "Karan Singh": {
       "team": "Cyprus",
@@ -12583,9 +12631,9 @@
     "Karma Dorji": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 15
+        "T20I": 18
       },
-      "last": "2025-12-29"
+      "last": "2026-12-08"
     },
     "Karweng NG": {
       "team": "Philippines",
@@ -12643,10 +12691,10 @@
       "team": "Bangladesh",
       "formats": {
         "Test": 19,
-        "ODI": 2,
+        "ODI": 4,
         "T20I": 1
       },
-      "last": "2026-11-23"
+      "last": "2026-12-07"
     },
     "Khaled Mahmud": {
       "team": "Bangladesh",
@@ -12791,9 +12839,9 @@
       "team": "United Arab Emirates",
       "formats": {
         "T20I": 5,
-        "ODI": 13
+        "ODI": 15
       },
-      "last": "2026-11-04"
+      "last": "2026-12-07"
     },
     "Kim Daeyeon": {
       "team": "South Korea",
@@ -12986,10 +13034,10 @@
       "team": "South Africa",
       "formats": {
         "Test": 20,
-        "ODI": 71,
+        "ODI": 72,
         "T20I": 63
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "L Ronchi": {
       "team": "New Zealand",
@@ -13010,9 +13058,9 @@
     "L Shafeeg": {
       "team": "Maldives",
       "formats": {
-        "T20I": 22
+        "T20I": 25
       },
-      "last": "2024-10-22"
+      "last": "2026-12-08"
     },
     "L Siaka": {
       "team": "Papua New Guinea",
@@ -13038,9 +13086,9 @@
       "team": "Namibia",
       "formats": {
         "T20I": 18,
-        "ODI": 20
+        "ODI": 22
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "L Tucker": {
       "team": "Ireland",
@@ -13192,9 +13240,9 @@
       "formats": {
         "T20I": 17,
         "Test": 2,
-        "ODI": 4
+        "ODI": 5
       },
-      "last": "2026-12-01"
+      "last": "2026-12-04"
     },
     "LH Ferguson": {
       "team": "New Zealand",
@@ -13308,9 +13356,9 @@
         "ODM": 6,
         "T20I": 39,
         "IT20": 6,
-        "ODI": 56
+        "ODI": 58
       },
-      "last": "2026-11-22"
+      "last": "2026-12-06"
     },
     "LOB Cann": {
       "team": "Bermuda",
@@ -13423,10 +13471,10 @@
       "team": "Bangladesh",
       "formats": {
         "Test": 58,
-        "ODI": 95,
+        "ODI": 97,
         "T20I": 113
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "Lokesh Bam": {
       "team": "Nepal",
@@ -13677,9 +13725,9 @@
       "team": "Namibia",
       "formats": {
         "T20I": 14,
-        "ODI": 7
+        "ODI": 9
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "M Jansen": {
       "team": "South Africa",
@@ -14038,9 +14086,9 @@
       "formats": {
         "ODM": 2,
         "T20I": 29,
-        "ODI": 51
+        "ODI": 53
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "MA Agarwal": {
       "team": "India",
@@ -14172,9 +14220,9 @@
       "team": "Namibia",
       "formats": {
         "T20I": 34,
-        "ODI": 31
+        "ODI": 33
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "MB Tambe": {
       "team": "Finland",
@@ -14355,10 +14403,10 @@
         "ODM": 27,
         "IT20": 8,
         "MDM": 1,
-        "ODI": 80,
+        "ODI": 82,
         "T20I": 90
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "MG Johnson": {
       "team": "Australia",
@@ -14753,9 +14801,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 74,
-        "ODM": 15
+        "ODM": 15,
+        "ODI": 2
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "MO Jones": {
       "team": "Bermuda",
@@ -15261,9 +15310,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 70,
-        "ODM": 14
+        "ODM": 14,
+        "ODI": 2
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "Mehboob Ali": {
       "team": "Malta",
@@ -15276,10 +15326,10 @@
       "team": "Bangladesh",
       "formats": {
         "Test": 61,
-        "ODI": 109,
+        "ODI": 111,
         "T20I": 31
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "Mehrab Hossain jnr": {
       "team": "Bangladesh",
@@ -15386,9 +15436,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 45,
-        "ODM": 10
+        "ODM": 10,
+        "ODI": 2
       },
-      "last": "2026-10-08"
+      "last": "2026-12-07"
     },
     "Mohamed Shoib": {
       "team": "Singapore",
@@ -15600,10 +15651,10 @@
       "team": "Bangladesh",
       "formats": {
         "T20I": 35,
-        "ODI": 5,
+        "ODI": 6,
         "Test": 1
       },
-      "last": "2025-07-24"
+      "last": "2026-12-07"
     },
     "Mohammad Naveed": {
       "team": "United Arab Emirates",
@@ -16013,9 +16064,9 @@
       "team": "United Arab Emirates",
       "formats": {
         "T20I": 14,
-        "ODI": 6
+        "ODI": 8
       },
-      "last": "2026-11-04"
+      "last": "2026-12-07"
     },
     "Muhammad Salman": {
       "team": "Bahrain",
@@ -16035,9 +16086,9 @@
     "Muhammad Shahdad": {
       "team": "United Arab Emirates",
       "formats": {
-        "ODI": 17
+        "ODI": 19
       },
-      "last": "2026-11-22"
+      "last": "2026-12-07"
     },
     "Muhammad Siddiqui": {
       "team": "Slovenia",
@@ -16238,11 +16289,11 @@
     "Mustafizur Rahman": {
       "team": "Bangladesh",
       "formats": {
-        "ODI": 114,
+        "ODI": 115,
         "T20I": 119,
         "Test": 15
       },
-      "last": "2026-12-01"
+      "last": "2026-12-04"
     },
     "Mustapha Suwareh": {
       "team": "Gambia",
@@ -16303,9 +16354,9 @@
     "N Chejay": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 24
+        "T20I": 27
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "N Davin": {
       "team": "Namibia",
@@ -16417,6 +16468,14 @@
       },
       "last": "2026-05-30"
     },
+    "N Mokoena": {
+      "team": "South Africa",
+      "formats": {
+        "T20I": 6,
+        "ODI": 4
+      },
+      "last": "2026-12-04"
+    },
     "N Mugabe": {
       "team": "Kenya",
       "formats": {
@@ -16509,9 +16568,9 @@
       "formats": {
         "ODM": 4,
         "IT20": 5,
-        "T20I": 61
+        "T20I": 63
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "N Tanner": {
       "team": "Philippines",
@@ -16750,9 +16809,9 @@
       "team": "Nepal",
       "formats": {
         "T20I": 19,
-        "ODI": 15
+        "ODI": 16
       },
-      "last": "2026-11-22"
+      "last": "2026-12-04"
     },
     "NL McCullum": {
       "team": "New Zealand",
@@ -16881,9 +16940,9 @@
       "formats": {
         "ODM": 10,
         "T20I": 38,
-        "ODI": 30
+        "ODI": 31
       },
-      "last": "2026-08-11"
+      "last": "2026-12-07"
     },
     "NR Kumar": {
       "team": "Canada",
@@ -17072,9 +17131,9 @@
     "Namgay Thinley": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 38
+        "T20I": 41
       },
-      "last": "2026-02-28"
+      "last": "2026-12-08"
     },
     "Naseem Khushi": {
       "team": "Oman",
@@ -17243,10 +17302,10 @@
       "team": "Bangladesh",
       "formats": {
         "Test": 47,
-        "ODI": 60,
+        "ODI": 62,
         "T20I": 46
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "Nazmul Islam": {
       "team": "Bangladesh",
@@ -17301,9 +17360,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 18,
-        "ODM": 8
+        "ODM": 8,
+        "ODI": 1
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "Nishat Sakib": {
       "team": "South Korea",
@@ -17627,9 +17687,10 @@
       "team": "Uganda",
       "formats": {
         "ODM": 4,
-        "T20I": 14
+        "T20I": 14,
+        "ODI": 2
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "Omar Hayat": {
       "team": "Denmark",
@@ -17743,6 +17804,13 @@
       },
       "last": "2026-06-25"
     },
+    "P Jirapatananukul": {
+      "team": "Thailand",
+      "formats": {
+        "T20I": 11
+      },
+      "last": "2026-12-07"
+    },
     "P Kerai": {
       "team": "Kenya",
       "formats": {
@@ -17790,10 +17858,10 @@
       "team": "Bahrain",
       "formats": {
         "IT20": 4,
-        "T20I": 70,
+        "T20I": 72,
         "ODM": 7
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "P Malav": {
       "team": "Luxembourg",
@@ -17896,9 +17964,9 @@
     "P Suanchuai": {
       "team": "Thailand",
       "formats": {
-        "T20I": 32
+        "T20I": 34
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "P Subrayen": {
       "team": "South Africa",
@@ -17912,9 +17980,9 @@
     "P Thongsa": {
       "team": "Thailand",
       "formats": {
-        "T20I": 32
+        "T20I": 34
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "P Useni": {
       "team": "Nigeria",
@@ -18026,9 +18094,10 @@
       "team": "Jersey",
       "formats": {
         "T20I": 14,
-        "ODM": 4
+        "ODM": 4,
+        "ODI": 2
       },
-      "last": "2026-05-23"
+      "last": "2026-12-07"
     },
     "PBB Rajapaksa": {
       "team": "Sri Lanka",
@@ -18451,9 +18520,9 @@
       "team": "Bangladesh",
       "formats": {
         "T20I": 37,
-        "ODI": 4
+        "ODI": 6
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "Parvindar Kumar": {
       "team": "Kuwait",
@@ -18535,9 +18604,9 @@
       "formats": {
         "Test": 54,
         "T20I": 107,
-        "ODI": 163
+        "ODI": 165
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "QF Djakaridja": {
       "team": "Ivory Coast",
@@ -18604,10 +18673,10 @@
     "R Chopra": {
       "team": "United Arab Emirates",
       "formats": {
-        "ODI": 29,
+        "ODI": 31,
         "T20I": 38
       },
-      "last": "2026-11-04"
+      "last": "2026-12-07"
     },
     "R Clarke": {
       "team": "England",
@@ -18815,9 +18884,10 @@
       "team": "Uganda",
       "formats": {
         "T20I": 49,
-        "ODM": 8
+        "ODM": 8,
+        "ODI": 1
       },
-      "last": "2026-10-25"
+      "last": "2026-12-04"
     },
     "R Panchal": {
       "team": "Spain",
@@ -18900,9 +18970,10 @@
       "formats": {
         "IT20": 6,
         "T20I": 73,
-        "ODM": 14
+        "ODM": 14,
+        "ODI": 2
       },
-      "last": "2026-10-28"
+      "last": "2026-12-07"
     },
     "R Sandeep": {
       "team": "Eswatini",
@@ -18970,9 +19041,9 @@
       "formats": {
         "ODM": 2,
         "T20I": 56,
-        "ODI": 65
+        "ODI": 66
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "R Vinay Kumar": {
       "team": "India",
@@ -19327,10 +19398,10 @@
       "team": "Nepal",
       "formats": {
         "ODM": 11,
-        "ODI": 90,
+        "ODI": 92,
         "T20I": 83
       },
-      "last": "2026-10-19"
+      "last": "2026-12-06"
     },
     "RK Singh": {
       "team": "India",
@@ -19369,9 +19440,9 @@
       "team": "Bhutan",
       "formats": {
         "IT20": 3,
-        "T20I": 43
+        "T20I": 46
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "RM Haq": {
       "team": "Scotland",
@@ -19681,9 +19752,10 @@
       "team": "Uganda",
       "formats": {
         "ODM": 12,
-        "T20I": 26
+        "T20I": 26,
+        "ODI": 2
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "Rahat Ali": {
       "team": "Pakistan",
@@ -19737,9 +19809,10 @@
       "formats": {
         "ODM": 13,
         "IT20": 4,
-        "T20I": 7
+        "T20I": 7,
+        "ODI": 1
       },
-      "last": "2026-08-18"
+      "last": "2026-12-04"
     },
     "Rameez Khan": {
       "team": "Romania",
@@ -19856,9 +19929,10 @@
       "formats": {
         "ODM": 33,
         "IT20": 5,
-        "T20I": 84
+        "T20I": 84,
+        "ODI": 2
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "Rishad Hossain": {
       "team": "Bangladesh",
@@ -20106,9 +20180,9 @@
     "S Chophel": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 11
+        "T20I": 14
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "S Conteh": {
       "team": "Sierra Leone",
@@ -20351,10 +20425,10 @@
       "formats": {
         "ODM": 19,
         "T20I": 76,
-        "ODI": 80,
+        "ODI": 82,
         "IT20": 6
       },
-      "last": "2026-11-22"
+      "last": "2026-12-06"
     },
     "S Loday": {
       "team": "Bhutan",
@@ -20532,9 +20606,9 @@
     "S Rungrueang": {
       "team": "Thailand",
       "formats": {
-        "T20I": 25
+        "T20I": 27
       },
-      "last": "2026-06-26"
+      "last": "2026-12-07"
     },
     "S Samarawickrama": {
       "team": "Sri Lanka",
@@ -20746,9 +20820,9 @@
     "S Yeshi": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 42
+        "T20I": 45
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "S van Zyl": {
       "team": "South Africa",
@@ -21251,9 +21325,10 @@
       "team": "Uganda",
       "formats": {
         "T20I": 10,
-        "ODM": 5
+        "ODM": 5,
+        "ODI": 2
       },
-      "last": "2026-10-25"
+      "last": "2026-12-06"
     },
     "SM Boland": {
       "team": "Australia",
@@ -22572,9 +22647,9 @@
     "Shaof Hassan": {
       "team": "Maldives",
       "formats": {
-        "T20I": 12
+        "T20I": 15
       },
-      "last": "2024-10-23"
+      "last": "2026-12-08"
     },
     "Shariq Munir": {
       "team": "Qatar",
@@ -22658,9 +22733,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 46,
-        "ODM": 14
+        "ODM": 14,
+        "ODI": 2
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "Shivam Sharma": {
       "team": "Canada",
@@ -22715,9 +22791,9 @@
       "formats": {
         "T20I": 59,
         "Test": 15,
-        "ODI": 39
+        "ODI": 40
       },
-      "last": "2026-12-01"
+      "last": "2026-12-04"
     },
     "Shubham Ranjane": {
       "team": "United States of America",
@@ -22739,10 +22815,10 @@
     "Shujaat Rasool": {
       "team": "Bahrain",
       "formats": {
-        "T20I": 13,
+        "T20I": 15,
         "ODM": 2
       },
-      "last": "2026-10-14"
+      "last": "2026-12-07"
     },
     "Shunan Ali": {
       "team": "Maldives",
@@ -22843,10 +22919,10 @@
     "Sohail Ahmed": {
       "team": "Bahrain",
       "formats": {
-        "T20I": 78,
+        "T20I": 80,
         "ODM": 13
       },
-      "last": "2026-08-18"
+      "last": "2026-12-07"
     },
     "Sohail Khan": {
       "team": "Pakistan",
@@ -22947,9 +23023,9 @@
       "team": "Canada",
       "formats": {
         "T20I": 6,
-        "ODI": 6
+        "ODI": 8
       },
-      "last": "2026-10-17"
+      "last": "2026-12-07"
     },
     "Sulaiman Ali": {
       "team": "Bulgaria",
@@ -23127,9 +23203,9 @@
       "formats": {
         "ODM": 7,
         "IT20": 3,
-        "T20I": 45
+        "T20I": 48
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "T Kaisala": {
       "team": "Samoa",
@@ -23324,10 +23400,10 @@
       "team": "South Africa",
       "formats": {
         "T20I": 50,
-        "ODI": 15,
+        "ODI": 17,
         "Test": 15
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "T Suri": {
       "team": "United Arab Emirates",
@@ -23400,10 +23476,10 @@
       "team": "South Africa",
       "formats": {
         "Test": 18,
-        "ODI": 23,
+        "ODI": 24,
         "T20I": 10
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "T van der Gugten": {
       "team": "Netherlands",
@@ -23952,9 +24028,9 @@
       "team": "Bangladesh",
       "formats": {
         "T20I": 6,
-        "ODI": 12
+        "ODI": 14
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "Tanwir Afzal": {
       "team": "Hong Kong",
@@ -23978,11 +24054,11 @@
     "Tanzid Hasan": {
       "team": "Bangladesh",
       "formats": {
-        "ODI": 36,
+        "ODI": 37,
         "T20I": 50,
         "Test": 7
       },
-      "last": "2026-12-01"
+      "last": "2026-12-04"
     },
     "Tanzim Hasan Sakib": {
       "team": "Bangladesh",
@@ -24025,26 +24101,26 @@
     "Tashi Dorji": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 19
+        "T20I": 22
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "Tashi Phuntsho": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 23
+        "T20I": 26
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "Taskin Ahmed": {
       "team": "Bangladesh",
       "formats": {
-        "ODI": 82,
+        "ODI": 83,
         "T20I": 84,
         "Test": 23,
         "IT20": 1
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "Taufeeq Umar": {
       "team": "Pakistan",
@@ -24072,9 +24148,9 @@
     "Tenjin Rabgey": {
       "team": "Bhutan",
       "formats": {
-        "T20I": 41
+        "T20I": 44
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "Thuya Aung": {
       "team": "Myanmar",
@@ -24104,10 +24180,10 @@
       "team": "Bangladesh",
       "formats": {
         "T20I": 63,
-        "ODI": 47,
+        "ODI": 49,
         "Test": 5
       },
-      "last": "2026-12-01"
+      "last": "2026-12-07"
     },
     "Tshering Tashi": {
       "team": "Bhutan",
@@ -24218,9 +24294,9 @@
       "team": "Maldives",
       "formats": {
         "IT20": 7,
-        "T20I": 41
+        "T20I": 44
       },
-      "last": "2026-10-14"
+      "last": "2026-12-08"
     },
     "Umar Akmal": {
       "team": "Pakistan",
@@ -24374,10 +24450,10 @@
     "V Aravind": {
       "team": "United Arab Emirates",
       "formats": {
-        "ODI": 63,
+        "ODI": 65,
         "T20I": 36
       },
-      "last": "2025-05-06"
+      "last": "2026-12-07"
     },
     "V Ateak": {
       "team": "Ghana",
@@ -24834,9 +24910,9 @@
     "W Ngowhuad": {
       "team": "Thailand",
       "formats": {
-        "T20I": 13
+        "T20I": 15
       },
-      "last": "2026-02-28"
+      "last": "2026-12-07"
     },
     "W Niyitanga": {
       "team": "Rwanda",
@@ -24951,9 +25027,9 @@
     "WJ Malinda": {
       "team": "Maldives",
       "formats": {
-        "T20I": 10
+        "T20I": 13
       },
-      "last": "2023-10-05"
+      "last": "2026-12-08"
     },
     "WK McCallan": {
       "team": "Ireland",
@@ -24967,9 +25043,10 @@
       "team": "Italy",
       "formats": {
         "T20I": 8,
-        "ODM": 4
+        "ODM": 4,
+        "ODI": 2
       },
-      "last": "2026-02-09"
+      "last": "2026-12-06"
     },
     "WP Masakadza": {
       "team": "Zimbabwe",
@@ -25313,10 +25390,10 @@
     "YS Samra": {
       "team": "Canada",
       "formats": {
-        "ODI": 18,
+        "ODI": 20,
         "T20I": 18
       },
-      "last": "2026-10-17"
+      "last": "2026-12-07"
     },
     "YSD Seneveratne": {
       "team": "Cayman Islands",
@@ -25361,9 +25438,10 @@
       "team": "Kuwait",
       "formats": {
         "T20I": 60,
-        "ODM": 14
+        "ODM": 14,
+        "ODI": 2
       },
-      "last": "2026-10-30"
+      "last": "2026-12-07"
     },
     "Yasir Ali": {
       "team": "Spain",
@@ -25377,11 +25455,11 @@
     "Yasir Ali Chowdhury": {
       "team": "Bangladesh",
       "formats": {
-        "ODI": 7,
+        "ODI": 8,
         "Test": 6,
         "T20I": 14
       },
-      "last": "2026-12-01"
+      "last": "2026-12-04"
     },
     "Yasir Arafat": {
       "team": "Pakistan",
@@ -25570,10 +25648,10 @@
         "MDM": 2,
         "ODM": 13,
         "IT20": 6,
-        "ODI": 67,
+        "ODI": 69,
         "T20I": 83
       },
-      "last": "2026-11-01"
+      "last": "2026-12-06"
     },
     "ZE Surkari": {
       "team": "Canada",
@@ -25597,9 +25675,10 @@
       "team": "Jersey",
       "formats": {
         "T20I": 31,
-        "ODM": 15
+        "ODM": 15,
+        "ODI": 2
       },
-      "last": "2026-10-31"
+      "last": "2026-12-07"
     },
     "ZR Jaboneke": {
       "team": "Tanzania",
@@ -25639,6 +25718,13 @@
         "T20I": 18
       },
       "last": "2026-05-23"
+    },
+    "Zahid Shirzad": {
+      "team": "Canada",
+      "formats": {
+        "ODI": 11
+      },
+      "last": "2026-12-07"
     },
     "Zahidullah Kamal": {
       "team": "Finland",
