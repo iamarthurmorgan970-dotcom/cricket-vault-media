@@ -1,14 +1,13 @@
-started: 2026-12-10 15:44:24 UTC
+started: 2026-12-11 16:54:45 UTC
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-total 147476
-drwxr-xr-x  2 runner runner      4096 Dec 10 15:44 .
-drwxrwxrwt 13 root   root        4096 Dec 10 15:44 ..
--rw-r--r--  1 runner runner 150729036 Dec 10 15:44 all.zip
--rw-r--r--  1 runner runner    273046 Dec 10 15:44 recent.zip
-Today 2026-12-10; recent data: recent.zip
-Worm candidates since 2026-12-05: 0
-Players index: 3156 players
-Ready to schedule: 5 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12']
-finished: 2026-12-10 15:45:05 UTC; render step outcome: success
+total 308
+drwxr-xr-x  2 runner runner   4096 Dec 11 16:54 .
+drwxrwxrwt 13 root   root     4096 Dec 11 16:54 ..
+-rw-r--r--  1 runner runner 304074 Dec 11 16:54 recent.zip
+Today 2026-12-11; recent data: recent.zip
+Worm candidates since 2026-12-06: 1
+  rendered thriller-1525667 (60): 8 off 6 to win… can SA do it? 😳 BAN vs SA last over
+Ready to schedule: 6 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12', 'thriller-1525667']
+finished: 2026-12-11 16:55:03 UTC; render step outcome: success

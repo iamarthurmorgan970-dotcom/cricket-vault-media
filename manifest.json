@@ -1038,6 +1038,18 @@
         "https://www.espncricinfo.com/records/most-sixes-in-an-innings-283021",
         "https://www.espncricinfo.com/records/season/batting-most-sixes-innings/2025-26-2025to26/test-matches-1"
       ]
+    },
+    {
+      "id": "thriller-1525667",
+      "kind": "thriller",
+      "created": "2026-12-11",
+      "match_date": "2026-12-10",
+      "priority": 60,
+      "expires": "2026-12-14",
+      "suggested_title": "8 off 6 to win… can SA do it? 😳 BAN vs SA last over",
+      "status": "ready",
+      "file": "shorts/ready/thriller-1525667.mp4",
+      "facts_file": "shorts/ready/thriller-1525667.json"
     }
   ]
 }
