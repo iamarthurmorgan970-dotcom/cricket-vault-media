@@ -1050,6 +1050,18 @@
       "status": "ready",
       "file": "shorts/ready/thriller-1525667.mp4",
       "facts_file": "shorts/ready/thriller-1525667.json"
+    },
+    {
+      "id": "worm-1529235",
+      "kind": "worm",
+      "created": "2026-12-14",
+      "match_date": "2026-12-13",
+      "priority": 70,
+      "expires": "2026-12-17",
+      "suggested_title": "Sri Lanka beat India by 6 wickets 🔥 IND vs SL 1st ODI",
+      "status": "ready",
+      "file": "shorts/ready/worm-1529235.mp4",
+      "facts_file": "shorts/ready/worm-1529235.json"
     }
   ]
 }
