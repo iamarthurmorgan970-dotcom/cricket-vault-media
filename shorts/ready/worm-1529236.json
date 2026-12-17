@@ -1,0 +1,108 @@
+{
+  "kind": "worm",
+  "date": "2026-12-16",
+  "event": "Sri Lanka tour of India",
+  "match_number": 2,
+  "format": "ODI",
+  "match_type": "ODI",
+  "team_type": "international",
+  "gender": "male",
+  "venue": "M Chinnaswamy Stadium, Bengaluru",
+  "city": "Bengaluru",
+  "teams": [
+    "India",
+    "Sri Lanka"
+  ],
+  "result": "India won by 96 runs",
+  "outcome": {
+    "winner": "India",
+    "by": {
+      "runs": 96
+    }
+  },
+  "player_of_match": [
+    "RG Sharma"
+  ],
+  "super_over": false,
+  "innings": [
+    {
+      "team": "India",
+      "runs": 397,
+      "wickets": 8,
+      "legal_balls": 300,
+      "overs": "50",
+      "declared": false,
+      "top_batters": [
+        {
+          "name": "RG Sharma",
+          "runs": 179,
+          "balls": 122
+        },
+        {
+          "name": "Ishan Kishan",
+          "runs": 64,
+          "balls": 46
+        }
+      ],
+      "top_bowlers": [
+        {
+          "name": "MD Shanaka",
+          "wickets": 2,
+          "conceded": 41
+        },
+        {
+          "name": "AM Fernando",
+          "wickets": 2,
+          "conceded": 73
+        }
+      ]
+    },
+    {
+      "team": "Sri Lanka",
+      "runs": 301,
+      "wickets": 10,
+      "legal_balls": 238,
+      "overs": "39.4",
+      "declared": false,
+      "top_batters": [
+        {
+          "name": "DN Wellalage",
+          "runs": 94,
+          "balls": 65
+        },
+        {
+          "name": "PWH de Silva",
+          "runs": 58,
+          "balls": 39
+        }
+      ],
+      "top_bowlers": [
+        {
+          "name": "Mohammed Siraj",
+          "wickets": 3,
+          "conceded": 83
+        },
+        {
+          "name": "JJ Bumrah",
+          "wickets": 2,
+          "conceded": 37
+        }
+      ]
+    }
+  ],
+  "chase": {
+    "target": 398,
+    "target_balls": 300,
+    "final_over_reached": false,
+    "needed_in_final_over": 97,
+    "chased": false,
+    "balls_to_spare": null
+  },
+  "match_id": "1529236",
+  "on_screen_title": "India beat Sri Lanka by 96 runs",
+  "hook": [
+    "India vs Sri Lanka",
+    "INDIA BEAT SRI",
+    "LANKA BY 96 RUNS"
+  ]
+}
