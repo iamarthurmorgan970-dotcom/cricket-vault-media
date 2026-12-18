@@ -1,13 +1,8 @@
-started: 2026-12-17 07:35:59 UTC
-
-[notice] A new release of pip is available: 26.3 -> 26.3.1
-[notice] To update, run: pip install --upgrade pip
-total 356
-drwxr-xr-x  2 runner runner   4096 Dec 17 07:36 .
-drwxrwxrwt 12 root   root     4096 Dec 17 07:36 ..
--rw-r--r--  1 runner runner 353906 Dec 17 07:36 recent.zip
-Today 2026-12-17; recent data: recent.zip
-Worm candidates since 2026-12-12: 1
-  rendered worm-1529236 (70): India beat Sri Lanka by 96 runs 🔥 IND vs SL 2nd ODI
-Ready to schedule: 7 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12', 'worm-1529235', 'worm-1529236']
-finished: 2026-12-17 07:36:39 UTC; render step outcome: success
+started: 2026-12-18 06:58:07 UTC
+total 32
+drwxr-xr-x  2 runner runner  4096 Dec 18 06:58 .
+drwxrwxrwt 13 root   root    4096 Dec 18 06:58 ..
+-rw-r--r--  1 runner runner 12090 Dec 18 06:58 all.zip
+-rw-r--r--  1 runner runner 12169 Dec 18 06:58 recent.zip
+No usable Cricsheet data was downloaded.
+finished: 2026-12-18 06:58:21 UTC; render step outcome: failure
