@@ -1,8 +1,12 @@
-started: 2026-12-18 06:58:07 UTC
-total 32
-drwxr-xr-x  2 runner runner  4096 Dec 18 06:58 .
-drwxrwxrwt 13 root   root    4096 Dec 18 06:58 ..
--rw-r--r--  1 runner runner 12090 Dec 18 06:58 all.zip
--rw-r--r--  1 runner runner 12169 Dec 18 06:58 recent.zip
-No usable Cricsheet data was downloaded.
-finished: 2026-12-18 06:58:21 UTC; render step outcome: failure
+started: 2026-12-19 06:44:59 UTC
+total 147936
+drwxr-xr-x  2 runner runner      4096 Dec 19 06:45 .
+drwxrwxrwt 12 root   root        4096 Dec 19 06:45 ..
+-rw-r--r--  1 runner runner 151132973 Dec 19 06:45 all.zip
+-rw-r--r--  1 runner runner    342489 Dec 19 06:45 recent.zip
+Today 2026-12-19; recent data: recent.zip
+  expired worm-1529235
+Worm candidates since 2026-12-14: 0
+Players index: 3170 players
+Ready to schedule: 6 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12', 'worm-1529236']
+finished: 2026-12-19 06:45:47 UTC; render step outcome: success
