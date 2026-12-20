@@ -1074,6 +1074,18 @@
       "status": "ready",
       "file": "shorts/ready/worm-1529236.mp4",
       "facts_file": "shorts/ready/worm-1529236.json"
+    },
+    {
+      "id": "worm-1529237",
+      "kind": "worm",
+      "created": "2026-12-20",
+      "match_date": "2026-12-19",
+      "priority": 70,
+      "expires": "2026-12-23",
+      "suggested_title": "India beat Sri Lanka by 9 wickets 🔥 SL vs IND 3rd ODI",
+      "status": "ready",
+      "file": "shorts/ready/worm-1529237.mp4",
+      "facts_file": "shorts/ready/worm-1529237.json"
     }
   ]
 }
