@@ -1,10 +1,10 @@
-started: 2026-12-20 06:52:56 UTC
+started: 2026-12-21 07:39:33 UTC
 total 396
-drwxr-xr-x  2 runner runner   4096 Dec 20 06:53 .
-drwxrwxrwt 13 root   root     4096 Dec 20 06:53 ..
--rw-r--r--  1 runner runner 396446 Dec 20 06:53 recent.zip
-Today 2026-12-20; recent data: recent.zip
-Worm candidates since 2026-12-15: 1
-  rendered worm-1529237 (70): India beat Sri Lanka by 9 wickets 🔥 SL vs IND 3rd ODI
-Ready to schedule: 7 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12', 'worm-1529236', 'worm-1529237']
-finished: 2026-12-20 06:53:32 UTC; render step outcome: success
+drwxr-xr-x  2 runner runner   4096 Dec 21 07:39 .
+drwxrwxrwt 13 root   root     4096 Dec 21 07:39 ..
+-rw-r--r--  1 runner runner 396446 Dec 21 07:39 recent.zip
+Today 2026-12-21; recent data: recent.zip
+  expired worm-1529236
+Worm candidates since 2026-12-16: 0
+Ready to schedule: 6 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12', 'worm-1529237']
+finished: 2026-12-21 07:39:50 UTC; render step outcome: success
