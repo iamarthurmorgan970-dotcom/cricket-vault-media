@@ -1,0 +1,111 @@
+{
+  "kind": "thriller",
+  "date": "2026-12-27",
+  "event": "Sri Lanka tour of India",
+  "match_number": 3,
+  "format": "T20I",
+  "match_type": "T20",
+  "team_type": "international",
+  "gender": "male",
+  "venue": "Maharashtra Cricket Association Stadium, Pune",
+  "city": "Pune",
+  "teams": [
+    "India",
+    "Sri Lanka"
+  ],
+  "result": "India won by 17 runs",
+  "outcome": {
+    "winner": "India",
+    "by": {
+      "runs": 17
+    }
+  },
+  "player_of_match": [
+    "V Suryavanshi"
+  ],
+  "super_over": false,
+  "innings": [
+    {
+      "team": "India",
+      "runs": 259,
+      "wickets": 6,
+      "legal_balls": 120,
+      "overs": "20",
+      "declared": false,
+      "top_batters": [
+        {
+          "name": "V Suryavanshi",
+          "runs": 66,
+          "balls": 25
+        },
+        {
+          "name": "Tilak Varma",
+          "runs": 54,
+          "balls": 31
+        }
+      ],
+      "top_bowlers": [
+        {
+          "name": "KTH Ratnayake",
+          "wickets": 2,
+          "conceded": 51
+        },
+        {
+          "name": "E Malinga",
+          "wickets": 2,
+          "conceded": 55
+        }
+      ]
+    },
+    {
+      "team": "Sri Lanka",
+      "runs": 242,
+      "wickets": 10,
+      "legal_balls": 118,
+      "overs": "19.4",
+      "declared": false,
+      "top_batters": [
+        {
+          "name": "MD Shanaka",
+          "runs": 76,
+          "balls": 29
+        },
+        {
+          "name": "C Wickramasinghe",
+          "runs": 48,
+          "balls": 18
+        }
+      ],
+      "top_bowlers": [
+        {
+          "name": "Mohammed Siraj",
+          "wickets": 2,
+          "conceded": 35
+        },
+        {
+          "name": "AR Patel",
+          "wickets": 2,
+          "conceded": 52
+        }
+      ]
+    }
+  ],
+  "chase": {
+    "target": 260,
+    "target_balls": 120,
+    "final_over_reached": true,
+    "needed_in_final_over": 27,
+    "chased": false,
+    "balls_to_spare": null
+  },
+  "match_id": "1529240",
+  "on_screen_title": "SL NEED 27 OFF 6",
+  "final_over": [
+    "4",
+    "4",
+    "W",
+    "W"
+  ],
+  "before_final_over": "233/8",
+  "top_bowler_wickets_before_final_over": 2
+}

@@ -1,9 +1,10 @@
-started: 2026-12-31 08:21:05 UTC
-total 384
-drwxr-xr-x  2 runner runner   4096 Dec 31 08:21 .
-drwxrwxrwt 13 root   root     4096 Dec 31 08:21 ..
--rw-r--r--  1 runner runner 384543 Dec 31 08:21 recent.zip
-Today 2026-12-31; recent data: recent.zip
-Worm candidates since 2026-12-26: 0
-Ready to schedule: 5 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12']
-finished: 2026-12-31 08:21:17 UTC; render step outcome: success
+started: 2027-01-01 08:45:03 UTC
+total 184
+drwxr-xr-x  2 runner runner   4096 Jan  1 08:45 .
+drwxrwxrwt 13 root   root     4096 Jan  1 08:45 ..
+-rw-r--r--  1 runner runner 177110 Jan  1 08:45 recent.zip
+Today 2027-01-01; recent data: recent.zip
+Worm candidates since 2026-12-27: 1
+  rendered thriller-1529240 (70): 27 off 6 to win… can SL do it? 😳 IND vs SL last over
+Ready to schedule: 6 ['card-fastest-odi-double-hundreds', 'card-fastest-test-hundreds-mccullum-54', 'card-fastest-t20i-fifties-airee-9', 'card-shortest-tests-642-balls', 'card-most-sixes-test-innings-akram-jaiswal-12', 'thriller-1529240']
+finished: 2027-01-01 08:45:26 UTC; render step outcome: success

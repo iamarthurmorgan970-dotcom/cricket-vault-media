@@ -1086,6 +1086,18 @@
       "status": "expired",
       "file": "shorts/ready/worm-1529237.mp4",
       "facts_file": "shorts/ready/worm-1529237.json"
+    },
+    {
+      "id": "thriller-1529240",
+      "kind": "thriller",
+      "created": "2027-01-01",
+      "match_date": "2026-12-27",
+      "priority": 70,
+      "expires": "2026-12-31",
+      "suggested_title": "27 off 6 to win… can SL do it? 😳 IND vs SL last over",
+      "status": "ready",
+      "file": "shorts/ready/thriller-1529240.mp4",
+      "facts_file": "shorts/ready/thriller-1529240.json"
     }
   ]
 }
